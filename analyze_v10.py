@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""V10 reanalysis for BMJ Global Health review round 3 (DAT/CON/STA points).
+"""V10 reanalysis: data, conceptual and statistical checks (DAT/CON/STA).
 
 All inputs are official/public files already downloaded. No unpublished number
 is introduced. Outputs are written to results/v10_*.

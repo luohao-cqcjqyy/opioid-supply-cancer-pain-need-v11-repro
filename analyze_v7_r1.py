@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Address reviewer R1: supply-basket construct validity and excluding substances."""
+"""Supply-basket construct validity and substance exclusions (internal check R1)."""
 from pathlib import Path
 import json
 import numpy as np

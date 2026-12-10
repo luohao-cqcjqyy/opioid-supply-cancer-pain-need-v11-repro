@@ -1,6 +1,6 @@
 # V5 来源与复算说明
 
-V5 不引入新的外部数据库。所有数据仍来自 V3/V4 已记录的官方或同行评议来源；本轮仅按反馈重做表格结构、补充解释边界，并将已有结果表述为 BMJ Global Health 风格。
+V5 不引入新的外部数据库。所有数据仍来自 V3/V4 已记录的官方或同行评议来源；本轮仅按内部核查重做表格结构、补充解释边界，并将已有结果表述为标准期刊风格。
 
 ## 1. 继承的数据来源
 
@@ -38,7 +38,7 @@ V5 不引入新的外部数据库。所有数据仍来自 V3/V4 已记录的官�
 
 ## 3. V5 的编辑与结构变更
 
-- 摘要改为 BMJ Global Health 常用的 Objective/Design/Data sources/Methods/Results/Conclusions 结构。
+- 摘要改为 Objective/Design/Data sources/Methods/Results/Conclusions 结构。
 - “What this study adds” 改为 Summary box：What is already known / What this study adds / How this study might affect research, practice or policy。
 - 原表 2 拆为表 2a（相关分析）和表 2b（回归与重抽样），消除 ρ、β、CI、SE、p 混排。
 - 表 1 场景标签缩短并加表注；所有表格字号 9pt、内边距 2.5pt，并设置避免行跨页样式。

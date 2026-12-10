@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""V3 重算脚本：回应 SCI 审稿报告 C1-C8 的定量部分。
+"""V3 reanalysis script: quantitative part of the C1-C8 internal checks.
 
 所有输入均来自已下载的官方/公开数据或经核实的文献参数；缺失的外部参数
 不在此脚本内编造，而以可选配置文件读取，未配置时对应分析标记为 unavailable。

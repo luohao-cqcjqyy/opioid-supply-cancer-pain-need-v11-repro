@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""V9 reanalysis for the second BMJ Global Health pre-submission review.
+"""V9 reanalysis: second internal revision round.
 
 All numerical inputs come from official/public files already downloaded:
 GLOBOCAN 2024 API snapshots, INCB 2024 S-DDD table, INCB 2025 companion

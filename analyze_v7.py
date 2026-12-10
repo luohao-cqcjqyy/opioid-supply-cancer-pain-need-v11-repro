@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""V7 reanalysis responding to the BMJ Global Health peer-review report.
+"""V7 reanalysis: source verification and robustness checks.
 
 All primary inputs are official/public files already downloaded into this project.
 No external number is hand-entered except published parameter ranges that are
@@ -499,7 +499,7 @@ validation = {
 save_json("v7_external_validation.json", validation)
 
 # ---------------------------------------------------------------------------
-# 10. Additional reporting requested by reviewers
+# 10. Additional reporting checks
 # ---------------------------------------------------------------------------
 # Cluster bootstrap CI for HDI coefficient in model B
 cluster_names = pos["region"].unique()

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Reproducibility package for the V15 manuscript, including V14 revision-stage analyses, on opioid supply and cancer pain need"
+message: "Reproducibility package for the V14 manuscript, including the additional sensitivity analyses, on opioid supply and cancer pain need"
 title: "Reproducibility data and code: unequal reported opioid consumption relative to modelled cancer pain need across 175 countries"
 authors:
   - family-names: Luo

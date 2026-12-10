@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""V11 additions: three data-anchored responses to the V10 limitations paragraph.
+"""V11 additions: three data-anchored extensions of the V10 limitations paragraph.
 
 (1) WHO GHO health-system covariates (UHC service coverage index; medical doctors
     per 10 000) added to the region-FE regression, with CR2 and 9999-draw wild

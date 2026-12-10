@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Audit reviewer claim: DOME factor ~ 100/S-DDD => identity; tonnes invalid; codeine/pethidine overestimated."""
+"""Audit of DOME conversion claim: factor definition, tonnage and substance shares."""
 import csv, json
 
 BASE = "results"
