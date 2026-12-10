@@ -13,7 +13,8 @@ This package contains the minimum necessary inputs, code and outputs required to
 | `*.py` (root) | Analysis scripts in execution order (v3 -> v7 -> v9 -> v10 -> v11, plus the figure scripts `make_figure_v14.py` and `analyze_v14_sensitivity.py`) and audit scripts. Scripts resolve `data/` and `results/` relative to their own location, so they must stay at the package root. |
 | `data/` | Official source extracts at their original subpaths (`dome/`, `incb/`, `who/`, etc.) so the scripts run unchanged; three PDF reference documents are in `data/raw/` |
 | `results/` | All intermediate and final result tables, including `v14_figure1_unit_audit.json`, `v14_weighted_regression.json` and `v14_pain_gradient.csv/json` |
-| `manuscript/` | Anonymised (blinded) English manuscript source and its formatted HTML only; full author-identifying manuscript files are not deposited |
+
+No manuscript full text is deposited: only code, data and results are included, which is sufficient for reproduction.
 
 ## 2. Principal results reproduced here
 
@@ -58,7 +59,6 @@ sha256sum -c MANIFEST.sha256
 
 - `make_figure_v14.py` redraws Figure 1 panel A with axis units computed from the INCB S-DDD definition and writes `results/v14_figure1_unit_audit.json`.
 - `analyze_v14_sensitivity.py` adds a population-weighted WLS and two HDI-group pain-proportion bounding scenarios; outputs are `results/v14_weighted_regression.json` and `results/v14_pain_gradient.csv/json`.
-- `manuscript/` contains the anonymised V14 English source and its formatted HTML; author-identifying manuscript versions are not deposited, to avoid any prior-publication ambiguity.
 - These files are included in this Zenodo version and in the updated GitHub repository; they were absent from the original V11 deposit.
 
 ## 6. Licence and citation
