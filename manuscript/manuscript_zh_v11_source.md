@@ -283,7 +283,7 @@ RSR=1是全球平均份额参照，而非临床充足性阈值。全球示例数
 
 **保证人** Ranxi Shu为本研究的保证人，对研究实施与内容承担全部责任。
 
-**数据可得性** GLOBOCAN 2024数据取自IARC API v3；INCB 2024物质及配套表数据取自官方INCB文件；疼痛比例来自所引出版物；替代因子来自ANZCA 2025；SHS数据来自所引IAHPC镜像。来源URL、访问日期和SHA-256校验和见`gbd_globocan/results/v9_provenance.md`。V10与V11的脚本、表格、JSON输出、分析计划、图、核查清单及provenance已存入GitHub版本化仓库（https://github.com/luohao-cqcjqyy/opioid-supply-cancer-pain-need-v11-repro），并在Zenodo首次归档（V11 DOI: 10.5281/zenodo.25032541）。同行评审期间校正了图1坐标轴单位并新增两项敏感性分析；这些修订期文件（`make_figure_v14.py`、`analyze_v14_sensitivity.py`、`v14_figure1_unit_audit.json`、`v14_weighted_regression.json`、`v14_pain_gradient.csv/json`）及最终V15稿件源文件已纳入两处存档的更新版本（GitHub仓库；Zenodo DOI: 10.5281/zenodo.25050328；https://doi.org/10.5281/zenodo.25050328；概念DOI: 10.5281/zenodo.25032540）。两处存档均附MANIFEST.sha256及说明执行顺序的README。在固定随机种子下重跑所列脚本可复现V10/V11及V14结果。
+**数据可得性** GLOBOCAN 2024数据取自IARC API v3；INCB 2024物质及配套表数据取自官方INCB文件；疼痛比例来自所引出版物；替代因子来自ANZCA 2025；SHS数据来自所引IAHPC镜像。来源URL、访问日期和SHA-256校验和见`gbd_globocan/results/v9_provenance.md`。V10与V11的脚本、表格、JSON输出、分析计划、图、核查清单及provenance已存入GitHub版本化仓库（https://github.com/luohao-cqcjqyy/opioid-supply-cancer-pain-need-v11-repro），并在Zenodo首次归档（V11 DOI: 10.5281/zenodo.25032541）。同行评审期间校正了图1坐标轴单位并新增两项敏感性分析；这些修订期文件（`make_figure_v14.py`、`analyze_v14_sensitivity.py`、`v14_figure1_unit_audit.json`、`v14_weighted_regression.json`、`v14_pain_gradient.csv/json`）及最终V15稿件源文件已纳入两处存档的更新版本（GitHub仓库；Zenodo DOI: 10.5281/zenodo.25051475；https://doi.org/10.5281/zenodo.25051475；概念DOI: 10.5281/zenodo.25032540）。两处存档均附MANIFEST.sha256及说明执行顺序的README。在固定随机种子下重跑所列脚本可复现V10/V11及V14结果。
 
 ---
 
