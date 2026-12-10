@@ -2,7 +2,7 @@
 
 **Manuscript:** Unequal reported opioid consumption relative to modelled cancer pain need, and a distinction between absent and zero statistical returns, across 175 countries: a cross-sectional ecological analysis
 
-**Archived version:** Zenodo DOI `10.5281/zenodo.25051475` (concept DOI `10.5281/zenodo.25032540`). The original V10/V11 deposit remains available at DOI `10.5281/zenodo.25032541`.
+**Archived version:** Zenodo DOI `10.5281/zenodo.25053229` (concept DOI `10.5281/zenodo.25032540`). The original V10/V11 deposit remains available at DOI `10.5281/zenodo.25032541`.
 
 This package contains the minimum necessary inputs, code and outputs required to reproduce every number reported in the V14 manuscript. All source data are publicly available official statistics; no unpublished or patient-level data are included.
 
@@ -63,4 +63,4 @@ sha256sum -c MANIFEST.sha256
 
 ## 6. Licence and citation
 
-Code and compiled outputs are released for verification of the associated manuscript. Source data remain subject to the original publishers' terms (IARC, INCB, WHO, DOME, ANZCA). Please cite the manuscript and, when using this package, Zenodo DOI `10.5281/zenodo.25051475`.
+Code and compiled outputs are released for verification of the associated manuscript. Source data remain subject to the original publishers' terms (IARC, INCB, WHO, DOME, ANZCA). Please cite the manuscript and, when using this package, Zenodo DOI `10.5281/zenodo.25053229`.
