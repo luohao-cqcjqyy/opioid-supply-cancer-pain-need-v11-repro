@@ -1,0 +1,46 @@
+{
+  "unit_definitions": {
+    "INCB_S_DDDpmpd": "S-DDD per million inhabitants per day (official INCB definition)",
+    "need_per_100k": "need_primary / (population_millions * 10)",
+    "annual_ome_per_person": "annual_ome_sddd / population = ome_sdddpmpd * 365 / 1e6",
+    "percase_supply": "annual_ome_sddd / need_primary (unchanged; already correct)"
+  },
+  "official_source_files": [
+    "results/v3_table0_country_master.csv (GLOBOCAN 2024 API + INCB 2024 official tables)",
+    "results/incb_2024_substances.csv (INCB 2024 Consumption_in_S-DDD_2015-2024.xlsx)"
+  ],
+  "world_population": 7642295300.0,
+  "world_modelled_cancer_pain_patient_years": 4433300.0,
+  "world_annual_ome_sddd": 2398540152.0,
+  "global_need_per_100k": 58.01,
+  "global_annual_ome_sddd_per_person": 0.313851,
+  "v13_x_inflation_factor": 1000.0,
+  "v13_y_inflation_factor": 2739.726,
+  "panel_need_per_100k": {
+    "n": 138,
+    "min": 8.05,
+    "median": 42.416,
+    "max": 235.607
+  },
+  "panel_annual_ome_per_person": {
+    "n": 138,
+    "min": 1.03788e-05,
+    "median": 0.044047,
+    "max": 4.516978
+  },
+  "panel_percase_supply": {
+    "n": 138,
+    "min": 0.0826,
+    "median": 121.1803,
+    "max": 3196.46,
+    "ome_mg_per_sddd": 100,
+    "max_ome_grams_per_patient_year": 319.6
+  },
+  "usa_check": {
+    "population_millions": 329.0649,
+    "need_primary": 632497.41,
+    "ome_sdddpmpd": 7226.252575391327,
+    "corrected_need_per_100k": 192.211,
+    "corrected_annual_ome_per_person": 2.637582
+  }
+}

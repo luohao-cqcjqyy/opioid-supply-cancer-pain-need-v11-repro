@@ -1,0 +1,57 @@
+{
+  "source_of_bounds": "Snijders et al. 2023 pooled moderate-to-severe pain prevalence 30.6% (95% CI 26.9-34.4%); no HDI-specific pooled estimate is available.",
+  "interpretation": "Bounding scenarios only; not empirical HDI-specific prevalence estimates.",
+  "supply_share_by_group": {
+    "Low HDI": 0.0007224397890843857,
+    "Medium HDI": 0.005951624709573342,
+    "High HDI": 0.0803120911719551,
+    "Very High HDI": 0.9130138443293871
+  },
+  "scenarios": [
+    {
+      "scenario": "primary_common_0.306",
+      "p_low": 0.306,
+      "p_medium": 0.306,
+      "p_high": 0.306,
+      "p_very": 0.306,
+      "need_share_low": 0.0294592587,
+      "need_share_medium": 0.0956723425,
+      "need_share_high": 0.3645064121,
+      "need_share_very": 0.5103619867,
+      "rsr_low": 0.0245233526,
+      "rsr_medium": 0.0622084142,
+      "rsr_high": 0.2203310792,
+      "rsr_very": 1.7889534646
+    },
+    {
+      "scenario": "gradient_low_to_high",
+      "p_low": 0.269,
+      "p_medium": 0.294,
+      "p_high": 0.319,
+      "p_very": 0.344,
+      "need_share_low": 0.0241679746,
+      "need_share_medium": 0.0857827372,
+      "need_share_high": 0.3546190135,
+      "need_share_very": 0.5354302747,
+      "rsr_low": 0.0298924424,
+      "rsr_medium": 0.0693802146,
+      "rsr_high": 0.2264742952,
+      "rsr_very": 1.705196526
+    },
+    {
+      "scenario": "gradient_high_to_low",
+      "p_low": 0.344,
+      "p_medium": 0.319,
+      "p_high": 0.294,
+      "p_very": 0.269,
+      "need_share_low": 0.0355446566,
+      "need_share_medium": 0.1070461759,
+      "need_share_high": 0.3758777077,
+      "need_share_very": 0.4815314598,
+      "rsr_low": 0.0203248493,
+      "rsr_medium": 0.0555986672,
+      "rsr_high": 0.2136654809,
+      "rsr_very": 1.8960627094
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "model": "WLS log(annual OME-SDDD / need_primary) ~ log HDI + region FE; weights = GLOBOCAN 2024 population (millions)",
+  "n": 138,
+  "clusters": 19,
+  "beta_log_hdi": 5.64308101566115,
+  "cluster_se": 1.4039234636889326,
+  "cluster_p": 5.831990350593543e-05,
+  "cluster_ci95": [
+    2.891441589780116,
+    8.394720441542184
+  ],
+  "r2_weighted": 0.799381136030487,
+  "unweighted_beta": 4.509362560828267,
+  "why_primary_is_unweighted": "The inferential unit is the country; equal country weights avoid letting China and India alone determine the gradient. The weighted fit is a sensitivity, not the primary estimand."
+}

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "Reproducibility package for the V11 manuscript on opioid supply and cancer pain need"
-title: "Reproducibility data and code: Zero-reported opioid supply versus modelled cancer pain need across 175 countries"
+message: "Reproducibility package for the V15 manuscript, including V14 revision-stage analyses, on opioid supply and cancer pain need"
+title: "Reproducibility data and code: unequal reported opioid consumption relative to modelled cancer pain need across 175 countries"
 authors:
   - family-names: Luo
     given-names: Hao
@@ -20,6 +20,8 @@ authors:
     given-names: Jie
   - family-names: Shu
     given-names: Ranxi
-version: 1.0.0
+version: 2.0.0
 date-released: 2026-12-10
+doi: 10.5281/zenodo.25050328
+url: https://github.com/luohao-cqcjqyy/opioid-supply-cancer-pain-need-v11-repro
 license: CC-BY-4.0
