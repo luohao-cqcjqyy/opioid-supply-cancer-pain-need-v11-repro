@@ -1,0 +1,5 @@
+﻿hdi_group,n_countries,n_zero_reported,pct_zero_reported,zero_need_n,pct_of_group_need,median_hdi_zero
+Low HDI,33,17,51.5,63759,48.82,0.483
+Medium HDI,38,10,26.3,9463,2.23,0.611
+High HDI,42,8,19.0,56297,3.48,0.743
+Very High HDI,62,2,3.2,19892,0.88,0.831

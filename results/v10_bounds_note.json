@@ -1,0 +1,5 @@
+{
+  "lower_bound": "All apparent-zero countries assigned zero reported consumption (observed data).",
+  "upper_bound": "The 23 countries with no 2024 STAT row assigned their region median per-patient-year reported consumption among positive reporters; not observed consumption.",
+  "note": "The 14 countries with STAT rows but zero values remain zero in both scenarios."
+}

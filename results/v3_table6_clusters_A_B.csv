@@ -1,0 +1,19 @@
+﻿country,iso3,hdi_group,region,need_primary,percap_supply,percase_supply,reported_zero,cluster_set
+China,CHN,High HDI,Eastern Asia,1033974.306,147.92250841802436,74.86882534100396,0,A_positive_reported_low_supply
+India,IND,Medium HDI,South Central Asia,283378.95,12.20635286208622,21.48298914121877,0,A_positive_reported_low_supply
+Japan,JPN,Very High HDI,Eastern Asia,246657.114,521.0978170173363,97.8237273529439,0,A_positive_reported_low_supply
+Indonesia,IDN,High HDI,South-Eastern Asia,93551.544,19.602977976630186,20.69821212143757,0,A_positive_reported_low_supply
+Bangladesh,BGD,Medium HDI,South Central Asia,33866.856,21.126098320934748,37.12341851277836,0,A_positive_reported_low_supply
+Argentina,ARG,Very High HDI,South America,31845.726,178.81650855519263,91.77834020803898,0,A_positive_reported_low_supply
+Ukraine,UKR,High HDI,Eastern Europe,30859.182,39.94434730356795,20.785155863820375,0,A_positive_reported_low_supply
+Philippines,PHL,High HDI,South-Eastern Asia,29344.482,46.600786859767474,62.668896349916785,0,A_positive_reported_low_supply
+Egypt,EGY,High HDI,Northern Africa,27435.654,49.828280413577914,66.54810324186184,0,A_positive_reported_low_supply
+Colombia,COL,High HDI,South America,25353.018,171.21066181935112,124.08007307847932,0,A_positive_reported_low_supply
+Nigeria,NGA,Low HDI,Western Africa,24415.434,6.941667879771714,20.854973825163263,0,A_positive_reported_low_supply
+Peru,PER,High HDI,South America,15950.556,53.78234033135342,40.011090083630926,0,A_positive_reported_low_supply
+Myanmar,MMR,Medium HDI,South-Eastern Asia,13005.306,9.60129343310605,14.563332581332592,0,A_positive_reported_low_supply
+Venezuela,VEN,Medium HDI,South America,11973.474,14.155010627609762,12.304626877713183,0,A_positive_reported_low_supply
+Viet Nam,VNM,High HDI,South-Eastern Asia,35027.514,0.0,0.0,1,B_zero_reported_to_verify
+Pakistan,PAK,Low HDI,South Central Asia,29692.71,0.0,0.0,1,B_zero_reported_to_verify
+Algeria,DZA,High HDI,Northern Africa,15248.898,0.0,0.0,1,B_zero_reported_to_verify
+Chile,CHL,Very High HDI,South America,13418.1,0.0,0.0,1,B_zero_reported_to_verify

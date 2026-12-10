@@ -1,0 +1,19 @@
+{
+  "uhc": {
+    "label": "UHC Service Coverage Index (SDG 3.8.1)",
+    "source_url": "https://ghoapi.azureedge.net/api/UHC_INDEX_REPORTED",
+    "indicator_code": "UHC_INDEX_REPORTED",
+    "retrieved_utc": "2026-12-10T00:58:18.552556Z",
+    "sha256": "0123af2f6a6d784780de667084d284d872aa006aaa2df84e5d772f5d3f939940",
+    "n_countries_2000_2024": 215
+  },
+  "doctors": {
+    "label": "Medical doctors per 10 000 population",
+    "source_url": "https://ghoapi.azureedge.net/api/HWF_0001",
+    "indicator_code": "HWF_0001",
+    "retrieved_utc": "2026-12-10T00:58:21.762670Z",
+    "sha256": "1c9638b85982bc60ef9baa3af49d7b6067cb06b7e3188da86ef9c1ebb703fec6",
+    "n_countries_2000_2024": 205
+  },
+  "selection_rule": "Latest year with a numeric value in 2000-2024 per ISO3 code; no post-2024 values used."
+}

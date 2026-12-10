@@ -1,0 +1,24 @@
+{
+  "model": "positive ~ log_hdi + log_need + C(region), cluster-robust by region",
+  "log_hdi_coefficient": 5.426167263267713,
+  "log_hdi_p": 0.0088,
+  "ame_definition": "Average marginal effect = mean over all 175 countries of the change in predicted probability when log(HDI) rises by 0.1, holding other covariates at observed values.",
+  "ame_log_hdi_plus_0_1": 0.05154813480066332,
+  "ame_hdi_plus_0_1_raw": 0.07928020677510493,
+  "ame_log_hdi_equiv_hdi_percent": 10.517091807564771,
+  "predictions": [
+    {
+      "hdi": 0.4,
+      "mean_predicted_probability": 0.5101457657168798
+    },
+    {
+      "hdi": 0.6,
+      "mean_predicted_probability": 0.7718026805674812
+    },
+    {
+      "hdi": 0.8,
+      "mean_predicted_probability": 0.9114763785173257
+    }
+  ],
+  "prediction_definition": "Mean predicted probability across all 175 countries with log HDI fixed at log(0.4), log(0.6) or log(0.8), other covariates at observed values."
+}

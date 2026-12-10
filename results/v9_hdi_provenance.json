@@ -1,0 +1,6 @@
+{
+  "source": "GLOBOCAN 2024 country-list API (hdi_value/hdi_label fields), derived from UNDP Human Development Report 2023/24 (published 2024; HDI reference year 2022)",
+  "n_countries_with_hdi_in_source": 176,
+  "n_excluded_countries_lacking_hdi": 10,
+  "matching_rule": "country-level HDI taken from the same GLOBOCAN 2024 country record as incidence/mortality/population; exact ISO3 match to INCB 2024 country name required"
+}

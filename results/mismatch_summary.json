@@ -1,0 +1,117 @@
+{
+  "data_sources": {
+    "need": "GLOBOCAN 2024 API + Snijders 2022 meta-analysis (local estimate_pain.py)",
+    "supply": "INCB Narcotic Drugs 2025 / Consumption_in_S-DDD_2015-2024.xlsx, 2024 rows",
+    "supply_definition": "sum of 12 opioid analgesic substances, S-DDD per million inhabitants per day; annual S-DDD = S-DDDpmpd x population(millions) x 365"
+  },
+  "matched_countries": 175,
+  "unmatched_countries": [
+    {
+      "country": "Gaza Strip and West Bank",
+      "incb_name_tried": "State of Palestine"
+    }
+  ],
+  "global_pain_n": 24036885,
+  "global_annual_sddd": 5427896691,
+  "countries_zero_reported": 37,
+  "q75_pain_n": 65046,
+  "low_supply_cut_within_high_need": 27.47,
+  "high_need_low_supply_n": 15,
+  "correlations": [
+    {
+      "label": "HDI vs 国家级阿片消费 S-DDDpmpd（含零报告）",
+      "n": 175,
+      "rho": 0.822,
+      "p_approx": 2.1408219081867938e-27
+    },
+    {
+      "label": "HDI vs S-DDDpmpd（仅阳性报告国）",
+      "n": 138,
+      "rho": 0.8793,
+      "p_approx": 7.657090664340495e-25
+    },
+    {
+      "label": "HDI vs 每例癌痛 S-DDD/年（含零报告）",
+      "n": 175,
+      "rho": 0.7534,
+      "p_approx": 2.8450573052014976e-23
+    },
+    {
+      "label": "HDI vs 每例癌痛 S-DDD/年（仅阳性报告国）",
+      "n": 138,
+      "rho": 0.7688,
+      "p_approx": 2.276289607379042e-19
+    },
+    {
+      "label": "癌痛人数 vs S-DDDpmpd（含零报告）",
+      "n": 175,
+      "rho": 0.4598,
+      "p_approx": 1.3136153160959915e-09
+    },
+    {
+      "label": "癌痛人数 vs S-DDDpmpd（仅阳性报告国）",
+      "n": 138,
+      "rho": 0.3815,
+      "p_approx": 7.997853298149987e-06
+    }
+  ],
+  "hdi_groups": [
+    {
+      "hdi_group": "Low HDI",
+      "n_countries": 33,
+      "pain_n": 691414,
+      "pain_share_pct": 2.88,
+      "annual_sddd": 2370031,
+      "supply_share_pct": 0.04,
+      "supply_to_need_ratio": 0.015,
+      "weighted_sdddpmpd": 5.9,
+      "sddd_per_pain_per_year": 3.43,
+      "n_zero_reporters": 17
+    },
+    {
+      "hdi_group": "Medium HDI",
+      "n_countries": 38,
+      "pain_n": 2200691,
+      "pain_share_pct": 9.16,
+      "annual_sddd": 18761618,
+      "supply_share_pct": 0.35,
+      "supply_to_need_ratio": 0.038,
+      "weighted_sdddpmpd": 24.8,
+      "sddd_per_pain_per_year": 8.53,
+      "n_zero_reporters": 10
+    },
+    {
+      "hdi_group": "High HDI",
+      "n_countries": 42,
+      "pain_n": 8343305,
+      "pain_share_pct": 34.71,
+      "annual_sddd": 286067581,
+      "supply_share_pct": 5.27,
+      "supply_to_need_ratio": 0.152,
+      "weighted_sdddpmpd": 274.7,
+      "sddd_per_pain_per_year": 34.29,
+      "n_zero_reporters": 8
+    },
+    {
+      "hdi_group": "Very High HDI",
+      "n_countries": 62,
+      "pain_n": 12801475,
+      "pain_share_pct": 53.26,
+      "annual_sddd": 5120697461,
+      "supply_share_pct": 94.34,
+      "supply_to_need_ratio": 1.771,
+      "weighted_sdddpmpd": 8672.6,
+      "sddd_per_pain_per_year": 400.01,
+      "n_zero_reporters": 2
+    }
+  ],
+  "external_benchmark": {
+    "our_pain_main_2024_all176": 24044868,
+    "our_pain_main_2024_matched175": 24036885,
+    "our_modsev_2024": 16528734,
+    "shs_total_2021": 73500000,
+    "shs_cancer_excl_leuk_2021": 16600000,
+    "pain_main_vs_shs_cancer_ratio": 1.448,
+    "modsev_vs_shs_cancer_ratio": 0.996
+  }
+}

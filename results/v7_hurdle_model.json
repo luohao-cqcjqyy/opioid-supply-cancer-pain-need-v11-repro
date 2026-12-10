@@ -1,0 +1,25 @@
+{
+  "n": 175,
+  "n_positive": 138,
+  "n_zero": 37,
+  "log_hdi_coef": 5.426167263267713,
+  "log_hdi_p": 0.008799,
+  "log_need_coef": 0.5342122337941608,
+  "log_need_p": 0.006577,
+  "ame_log_hdi_plus_0.1": 0.05154813480066332,
+  "predictions": [
+    {
+      "hdi": 0.4,
+      "mean_predicted_report_probability": 0.5101457657168798
+    },
+    {
+      "hdi": 0.6,
+      "mean_predicted_report_probability": 0.7718026805674812
+    },
+    {
+      "hdi": 0.8,
+      "mean_predicted_report_probability": 0.9114763785173257
+    }
+  ],
+  "positive_part_beta_hdi": 4.50936256082826
+}

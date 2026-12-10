@@ -1,0 +1,239 @@
+{
+  "seed": 20261206,
+  "full_sample_log_hdi": {
+    "country": "full_sample",
+    "coef": 4.290961604179286,
+    "cluster_se": 2.037109891734984,
+    "p": 0.03516990555423147,
+    "ci_low": 0.2982995838284288,
+    "ci_high": 8.283623624530144
+  },
+  "bootstrap_summary": [
+    {
+      "metric": "n_bootstrap_success",
+      "value": 1000.0
+    },
+    {
+      "metric": "coef_mean",
+      "value": 4.914937538454947
+    },
+    {
+      "metric": "coef_sd",
+      "value": 1.964658478606051
+    },
+    {
+      "metric": "coef_q2.5",
+      "value": 1.1467366441151734
+    },
+    {
+      "metric": "coef_q50",
+      "value": 4.760085299510381
+    },
+    {
+      "metric": "coef_q97.5",
+      "value": 8.856870367941829
+    },
+    {
+      "metric": "frac_positive",
+      "value": 0.996
+    },
+    {
+      "metric": "frac_p_lt_0.05",
+      "value": 0.581
+    },
+    {
+      "metric": "full_sample_coef",
+      "value": 4.290961604179286
+    },
+    {
+      "metric": "full_sample_p",
+      "value": 0.03516990555423147
+    }
+  ],
+  "loo_summary": [
+    {
+      "metric": "n_loo",
+      "value": 138.0
+    },
+    {
+      "metric": "coef_min",
+      "value": 3.7488990587302706
+    },
+    {
+      "metric": "coef_max",
+      "value": 6.269546274141164
+    },
+    {
+      "metric": "coef_mean",
+      "value": 4.297092528017677
+    },
+    {
+      "metric": "frac_p_lt_0.05",
+      "value": 0.9637681159420289
+    },
+    {
+      "metric": "full_sample_coef",
+      "value": 4.290961604179286
+    }
+  ],
+  "loo_most_influential": [
+    {
+      "country": "Chad",
+      "iso3": "TCD",
+      "coef": 6.269546274141164,
+      "p": 4.5850102699144636e-06,
+      "abs_delta": 1.9785846699618777
+    },
+    {
+      "country": "Angola",
+      "iso3": "AGO",
+      "coef": 4.947760058487958,
+      "p": 0.0008451796470744954,
+      "abs_delta": 0.6567984543086718
+    },
+    {
+      "country": "Guinea",
+      "iso3": "GIN",
+      "coef": 3.7488990587302706,
+      "p": 0.05150089577632832,
+      "abs_delta": 0.5420625454490158
+    },
+    {
+      "country": "Syrian Arab Republic",
+      "iso3": "SYR",
+      "coef": 4.8024475351148395,
+      "p": 0.03809503600230499,
+      "abs_delta": 0.5114859309355531
+    },
+    {
+      "country": "Armenia",
+      "iso3": "ARM",
+      "coef": 3.9175593247319274,
+      "p": 0.05419987555043819,
+      "abs_delta": 0.37340227944735904
+    }
+  ],
+  "loo_named_checks": [
+    {
+      "country": "China",
+      "iso3": "CHN",
+      "coef": 4.292121842564341,
+      "p": 0.0353617210732953,
+      "abs_delta": 0.001160238385054413
+    },
+    {
+      "country": "United States of America",
+      "iso3": "USA",
+      "coef": 4.293864955518289,
+      "p": 0.035271541792955344,
+      "abs_delta": 0.0029033513390022136
+    },
+    {
+      "country": "India",
+      "iso3": "IND",
+      "coef": 4.268480237644363,
+      "p": 0.03648965418736402,
+      "abs_delta": 0.022481366534923275
+    },
+    {
+      "country": "Germany",
+      "iso3": "DEU",
+      "coef": 4.28897186169228,
+      "p": 0.03541153320979117,
+      "abs_delta": 0.0019897424870061187
+    }
+  ],
+  "alternative_factors": {
+    "Pethidine": 0.25,
+    "Codeine": 0.13,
+    "Morphine": 1.0,
+    "Oxycodone": 1.5,
+    "Hydromorphone": 5.0,
+    "Fentanyl": 83.33
+  },
+  "alternative_factor_note": "ANZCA oral factors replace oxycodone 1.33->1.5 and codeine 0.417->0.13; morphine and hydromorphone unchanged; fentanyl and pethidine retained at DOME values because ANZCA does not give a comparable oral mg-to-oral-morphine factor.",
+  "alternative_factor_summary": [
+    {
+      "metric": "dome_total_annual_ome_sddd",
+      "value": 2398540151.555244
+    },
+    {
+      "metric": "alt_total_annual_ome_sddd",
+      "value": 2487276119.3452435
+    },
+    {
+      "metric": "alt_vs_dome_ratio",
+      "value": 1.0369958233688363
+    },
+    {
+      "metric": "spearman_percase_dome_vs_alt",
+      "value": 0.9956208945886768
+    },
+    {
+      "metric": "spearman_need_vs_alt_supply",
+      "value": 0.837283584747562
+    },
+    {
+      "metric": "spearman_need_vs_dome_supply",
+      "value": 0.8389868238700058
+    },
+    {
+      "metric": "top10_overlap",
+      "value": 9.0
+    }
+  ],
+  "snr_compare": [
+    {
+      "hdi_group": "High HDI",
+      "need_total": 1615966.1099999999,
+      "dome_supply": 192631775.33129978,
+      "need_share": 0.3645064121408289,
+      "dome_supply_share": 0.0803120911719551,
+      "dome_snr": 0.22033107922646397,
+      "alt_supply": 180225873.36129975,
+      "alt_supply_share": 0.07245913389332215,
+      "alt_snr": 0.19878699380829326,
+      "snr_rank_dome": 2,
+      "snr_rank_alt": 2
+    },
+    {
+      "hdi_group": "Low HDI",
+      "need_total": 130601.718,
+      "dome_supply": 1732800.8412000008,
+      "need_share": 0.029459258676908958,
+      "dome_supply_share": 0.0007224397890843857,
+      "dome_snr": 0.024523352641275236,
+      "alt_supply": 1636204.0812000008,
+      "alt_supply_share": 0.0006578296910721432,
+      "alt_snr": 0.022330150880129566,
+      "snr_rank_dome": 4,
+      "snr_rank_alt": 4
+    },
+    {
+      "hdi_group": "Medium HDI",
+      "need_total": 424144.152,
+      "dome_supply": 14275210.832899978,
+      "need_share": 0.09567234245774771,
+      "dome_supply_share": 0.005951624709573342,
+      "dome_snr": 0.06220841422589595,
+      "alt_supply": 14054294.88289998,
+      "alt_supply_share": 0.005650476347836952,
+      "alt_snr": 0.05906070869261304,
+      "snr_rank_dome": 3,
+      "snr_rank_alt": 3
+    },
+    {
+      "hdi_group": "Very High HDI",
+      "need_total": 2262587.562,
+      "dome_supply": 2189900364.5498443,
+      "need_share": 0.5103619867245145,
+      "dome_supply_share": 0.9130138443293871,
+      "dome_snr": 1.7889534645577314,
+      "alt_supply": 2291359747.019844,
+      "alt_supply_share": 0.9212325600677687,
+      "alt_snr": 1.8050571634071089,
+      "snr_rank_dome": 1,
+      "snr_rank_alt": 1
+    }
+  ]
+}

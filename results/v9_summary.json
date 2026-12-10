@@ -1,0 +1,21 @@
+{
+  "n_countries": 175,
+  "n_positive_reporters": 138,
+  "n_zero_reported": 37,
+  "global_need_cases": 4433299.542,
+  "global_annual_OME_SDDD": 2398540151.555244,
+  "corrected_death_need_cases": 7751202.400000001,
+  "old_death_need_cases": 15502404.8,
+  "zero_classes": {
+    "no_2024_statistical_submission": 23,
+    "submitted_zero_all_INCB12": 14
+  },
+  "imputation_VH_share_reported_vs_imputed": [
+    0.9130138443293868,
+    0.9112126765265394
+  ],
+  "primary_FE_beta": 4.509362560828267,
+  "no_FE_beta": 5.677786338112595,
+  "drop_Chad_beta": 5.444413498530756,
+  "drop_top5_beta": 5.272824928037711
+}

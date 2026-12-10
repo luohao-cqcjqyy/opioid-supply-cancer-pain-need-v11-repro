@@ -1,0 +1,5 @@
+﻿hdi_group,baseline_snr,break_even_attribution_fraction,snr_at_50pct,snr_at_25pct,snr_at_10pct
+Low HDI,0.0245,40.8163,0.0123,0.0061,0.0025
+Medium HDI,0.0622,16.0772,0.0311,0.0155,0.0062
+High HDI,0.2203,4.5393,0.1101,0.0551,0.022
+Very High HDI,1.789,0.559,0.8945,0.4472,0.1789

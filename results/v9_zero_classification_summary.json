@@ -1,0 +1,26 @@
+{
+  "n_zero_reported": 37,
+  "by_classification": {
+    "no_2024_statistical_submission": 23,
+    "submitted_zero_all_INCB12": 14
+  },
+  "need_by_classification": {
+    "no_2024_statistical_submission": 60118.29,
+    "submitted_zero_all_INCB12": 89292.942
+  },
+  "n_non_DOME_positive_countries": 0,
+  "by_hdi_group": {
+    "no_2024_statistical_submission": {
+      "High HDI": 4,
+      "Low HDI": 10,
+      "Medium HDI": 8,
+      "Very High HDI": 1
+    },
+    "submitted_zero_all_INCB12": {
+      "High HDI": 4,
+      "Low HDI": 7,
+      "Medium HDI": 2,
+      "Very High HDI": 1
+    }
+  }
+}

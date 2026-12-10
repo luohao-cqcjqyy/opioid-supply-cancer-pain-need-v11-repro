@@ -1,0 +1,18 @@
+{
+  "model": "log_percase ~ log_hdi + C(region)",
+  "beta_hat": 4.50936256082826,
+  "n": 138,
+  "clusters": 19,
+  "wild_cluster_p": 0.0162,
+  "wild_distribution_ci95": [
+    -3.855565672487577,
+    3.9148528482633727
+  ],
+  "draws": 5000,
+  "seed": 20261206,
+  "cluster_pairs_bootstrap_ci95": [
+    1.7965135585037384,
+    7.251553798798044
+  ],
+  "cluster_pairs_bootstrap_draws": 2500
+}

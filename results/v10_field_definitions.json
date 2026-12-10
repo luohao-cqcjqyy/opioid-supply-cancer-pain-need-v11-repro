@@ -1,0 +1,5 @@
+{
+  "STAT": "Country-submitted statistical return for that year and substance (columns include Consumption, Imports, Stock). Presence of STAT rows is an auditable proxy that a return exists; it is not a legal determination of submission.",
+  "EST": "INCB estimate of requirements, prepared by the Board rather than submitted by the country. EST rows do not establish that a country reported consumption.",
+  "apparent reporting status": "Classification inferred from the presence/absence and values of STAT rows only; it is not a legal or administrative status."
+}

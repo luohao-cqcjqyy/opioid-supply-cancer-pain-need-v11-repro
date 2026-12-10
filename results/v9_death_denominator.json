@@ -1,0 +1,56 @@
+{
+  "gLOBOCAN_metric": "type=1 mortality, sex=0 both sexes, aggregate cancer codes 39/40 excluded",
+  "global_deaths_all_186_countries": 9756557.0,
+  "deaths_by_sex_raw_all_sexes_186": {
+    "0": 9756557,
+    "1": 5479106,
+    "2": 4277451
+  },
+  "old_erroneous_all_sexes_deaths_175": 19378006.0,
+  "n_countries_with_deaths_175": 175,
+  "global_deaths_matched_175": 9689003.0,
+  "global_death_need_cases_80pct_175": 7751202.400000001,
+  "formula": "need_death80 = 0.80 * GLOBOCAN 2024 cancer deaths (matched 175 countries)",
+  "rho_need_share_death_vs_prevalence": 0.9771562919838782,
+  "p_need_share": "<0.001",
+  "rho_percase_death_vs_prevalence": 0.9916271457699455,
+  "p_percase": "<0.001",
+  "by_hdi_group": [
+    {
+      "hdi_group": "Low HDI",
+      "n_countries": 33,
+      "need": 431900.8,
+      "supply": 1732800.8412000008,
+      "need_share": 0.055720490539635494,
+      "supply_share": 0.0007224397890843857,
+      "snr": 0.012965424067300604
+    },
+    {
+      "hdi_group": "Medium HDI",
+      "n_countries": 38,
+      "need": 1126232.0,
+      "supply": 14275210.832899978,
+      "need_share": 0.14529771535832942,
+      "supply_share": 0.005951624709573342,
+      "snr": 0.04096158494230691
+    },
+    {
+      "hdi_group": "High HDI",
+      "n_countries": 42,
+      "need": 3290500.8000000003,
+      "supply": 192631775.33129978,
+      "need_share": 0.4245148855872993,
+      "supply_share": 0.0803120911719551,
+      "snr": 0.18918557133949862
+    },
+    {
+      "hdi_group": "Very High HDI",
+      "n_countries": 62,
+      "need": 2902568.8000000007,
+      "supply": 2189900364.5498433,
+      "need_share": 0.37446690851473574,
+      "supply_share": 0.9130138443293868,
+      "snr": 2.438169631465469
+    }
+  ]
+}

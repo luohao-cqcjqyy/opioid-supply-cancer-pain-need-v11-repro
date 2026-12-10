@@ -1,0 +1,5 @@
+﻿analysis,n,partial_rho,p_approx,ci95_low,ci95_high,diff,interpretation
+per-capita supply ~ pain prevalence | HDI,138,0.4163,3.8e-07,0.2362,0.5648,,
+per-capita supply ~ HDI | pain prevalence,138,0.4551,2.05e-08,0.3073,0.5886,,
+total supply ~ total need | population,138,0.8568,6.01e-41,0.8046,0.8971,,
+difference of partial correlations,138,,,-0.2169,0.3022,0.0414,"r(supply,HDI|pain) - r(supply,pain|HDI)"

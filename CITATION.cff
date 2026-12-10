@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Reproducibility package for the V11 manuscript on opioid supply and cancer pain need"
+title: "Reproducibility data and code: Zero-reported opioid supply versus modelled cancer pain need across 175 countries"
+authors:
+  - family-names: Luo
+    given-names: Hao
+  - family-names: Jiang
+    given-names: Guangde
+  - family-names: He
+    given-names: Wen
+  - family-names: Lian
+    given-names: Xinyan
+  - family-names: He
+    given-names: Juan
+  - family-names: Kuang
+    given-names: Junyi
+  - family-names: Wang
+    given-names: Yun
+  - family-names: Wang
+    given-names: Jie
+  - family-names: Shu
+    given-names: Ranxi
+version: 1.0.0
+date-released: 2026-12-10
+license: CC-BY-4.0

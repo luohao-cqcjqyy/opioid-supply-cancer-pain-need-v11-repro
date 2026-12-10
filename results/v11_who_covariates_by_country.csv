@@ -1,0 +1,139 @@
+﻿iso3,country,hdi_group,region,uhc_index,uhc_year,doctors_per_10k,doctors_year
+CHN,China,High HDI,Eastern Asia,85.0,2023,28.19,2023
+USA,United States of America,Very High HDI,Northern America,88.0,2023,26.54,2022
+IND,India,Medium HDI,South Central Asia,69.0,2023,9.55,2024
+JPN,Japan,Very High HDI,Eastern Asia,86.0,2023,26.49,2022
+DEU,Germany,Very High HDI,Western Europe,87.0,2023,45.93,2023
+RUS,Russian Federation,Very High HDI,Eastern Europe,81.0,2023,51.11,2022
+BRA,Brazil,High HDI,South America,84.0,2023,24.99,2024
+GBR,United Kingdom,Very High HDI,Northern Europe,88.0,2023,33.54,2023
+ITA,Italy,Very High HDI,Southern Europe,82.0,2023,53.06,2023
+FRA,France (metropolitan),Very High HDI,Western Europe,82.0,2023,40.09,2023
+IDN,Indonesia,High HDI,South-Eastern Asia,67.0,2023,5.59,2024
+CAN,Canada,Very High HDI,Northern America,92.0,2023,28.54,2024
+ESP,Spain,Very High HDI,Southern Europe,84.0,2023,44.29,2023
+AUS,Australia,Very High HDI,Australia/New Zealand,89.0,2023,42.28,2023
+KOR,"Korea, Republic of",Very High HDI,Eastern Asia,88.0,2023,26.63,2023
+TUR,Türkiye,Very High HDI,Western Asia,77.0,2023,23.4,2023
+POL,Poland,Very High HDI,Eastern Europe,82.0,2023,36.49,2023
+MEX,Mexico,High HDI,Central America,79.0,2023,27.52,2023
+THA,Thailand,Very High HDI,South-Eastern Asia,82.0,2023,5.91,2023
+NLD,The Netherlands,Very High HDI,Western Europe,85.0,2023,38.68,2023
+ARG,Argentina,Very High HDI,South America,80.0,2023,50.88,2023
+IRN,"Iran, Islamic Republic of",High HDI,South Central Asia,81.0,2023,18.11,2023
+UKR,Ukraine,High HDI,Eastern Europe,80.0,2023,35.31,2023
+BGD,Bangladesh,Medium HDI,South Central Asia,54.0,2023,7.22,2023
+PHL,Philippines,High HDI,South-Eastern Asia,69.0,2023,8.69,2024
+EGY,Egypt,High HDI,Northern Africa,71.0,2023,11.8,2021
+COL,Colombia,High HDI,South America,82.0,2023,25.37,2023
+NGA,Nigeria,Low HDI,Western Africa,47.0,2023,4.14,2024
+ROU,Romania,Very High HDI,Eastern Europe,77.0,2023,37.12,2023
+BEL,Belgium,Very High HDI,Western Europe,86.0,2023,33.91,2023
+ZAF,South Africa,High HDI,Southern Africa,74.0,2023,7.66,2024
+SWE,Sweden,Very High HDI,Northern Europe,85.0,2023,44.74,2022
+PRT,Portugal,Very High HDI,Southern Europe,83.0,2023,60.22,2023
+CZE,Czechia,Very High HDI,Eastern Europe,83.0,2023,42.39,2023
+PER,Peru,High HDI,South America,68.0,2023,16.88,2023
+CHE,Switzerland,Very High HDI,Western Europe,87.0,2023,45.59,2023
+HUN,Hungary,Very High HDI,Eastern Europe,80.0,2023,35.87,2023
+GRC,Greece,Very High HDI,Southern Europe,77.0,2023,67.12,2023
+DNK,Denmark,Very High HDI,Northern Europe,85.0,2023,45.3,2023
+MYS,Malaysia,Very High HDI,South-Eastern Asia,80.0,2023,22.72,2024
+AUT,Austria,Very High HDI,Western Europe,84.0,2023,56.7,2024
+MMR,Myanmar,Medium HDI,South-Eastern Asia,52.0,2023,7.57,2019
+VEN,Venezuela,Medium HDI,South America,75.0,2023,16.64,2017
+ETH,Ethiopia,Low HDI,Eastern Africa,33.0,2023,1.56,2024
+NOR,Norway,Very High HDI,Northern Europe,89.0,2023,49.75,2023
+BLR,Belarus,Very High HDI,Eastern Europe,80.0,2023,47.96,2024
+FIN,Finland,Very High HDI,Northern Europe,86.0,2023,28.75,2023
+CUB,Cuba,High HDI,Caribbean,86.0,2023,85.05,2022
+MAR,Morocco,Medium HDI,Northern Africa,65.0,2023,7.93,2023
+LKA,Sri Lanka,High HDI,South Central Asia,72.0,2023,11.36,2023
+SRB,Serbia,Very High HDI,Southern Europe,73.0,2023,32.15,2023
+IRL,Ireland,Very High HDI,Northern Europe,82.0,2023,39.89,2024
+ISR,Israel,Very High HDI,Western Asia,85.0,2023,39.22,2024
+NZL,New Zealand,Very High HDI,Australia/New Zealand,89.0,2023,37.72,2024
+UZB,Uzbekistan,High HDI,South Central Asia,79.0,2023,23.23,2023
+SVK,Slovakia,Very High HDI,Eastern Europe,78.0,2023,37.61,2023
+IRQ,Iraq,Medium HDI,Western Asia,64.0,2023,10.64,2023
+BGR,Bulgaria,High HDI,Eastern Europe,73.0,2023,43.92,2023
+HRV,Croatia,Very High HDI,Southern Europe,76.0,2023,39.73,2023
+ECU,Ecuador,High HDI,South America,78.0,2023,23.13,2020
+SAU,Saudi Arabia,Very High HDI,Western Asia,83.0,2023,34.06,2023
+KEN,Kenya,Medium HDI,Eastern Africa,57.0,2023,2.6,2024
+SGP,Singapore,Very High HDI,South-Eastern Asia,88.0,2023,26.7,2023
+UGA,Uganda,Medium HDI,Eastern Africa,54.0,2023,2.06,2024
+AGO,Angola,Medium HDI,Middle Africa,44.0,2023,2.02,2024
+GHA,Ghana,Medium HDI,Western Africa,56.0,2023,2.89,2024
+TZA,"Tanzania, United Republic of",Low HDI,Eastern Africa,49.0,2023,1.75,2024
+SYR,Syrian Arab Republic,Medium HDI,Western Asia,70.0,2023,16.27,2022
+DOM,Dominican Republic,High HDI,Caribbean,73.0,2023,21.22,2024
+ZWE,Zimbabwe,Medium HDI,Eastern Africa,59.0,2023,1.86,2024
+LTU,Lithuania,Very High HDI,Northern Europe,78.0,2023,46.45,2023
+NPL,Nepal,Medium HDI,South Central Asia,58.0,2023,10.88,2024
+GEO,Georgia,Very High HDI,Western Asia,71.0,2023,56.42,2023
+URY,Uruguay,Very High HDI,South America,85.0,2023,45.51,2023
+SVN,Slovenia,Very High HDI,Southern Europe,84.0,2023,35.07,2023
+MOZ,Mozambique,Low HDI,Eastern Africa,50.0,2023,0.91,2024
+GTM,Guatemala,Medium HDI,Central America,58.0,2023,16.27,2024
+LBN,Lebanon,High HDI,Western Asia,67.0,2023,26.8,2020
+YEM,Yemen,Low HDI,Western Asia,43.0,2023,1.65,2022
+CRI,Costa Rica,Very High HDI,Central America,84.0,2023,26.87,2022
+TUN,Tunisia,High HDI,Northern Africa,76.0,2023,12.38,2023
+CIV,Côte d'Ivoire,Low HDI,Western Africa,46.0,2023,2.55,2024
+BOL,Bolivia (Plurinational State of),Medium HDI,South America,67.0,2023,12.84,2021
+BIH,Bosnia Herzegovina,High HDI,Southern Europe,64.0,2023,25.84,2019
+ZMB,Zambia,Medium HDI,Eastern Africa,62.0,2023,1.63,2024
+AZE,Azerbaijan,High HDI,Western Asia,67.0,2023,31.85,2022
+LVA,Latvia,Very High HDI,Northern Europe,77.0,2023,33.52,2023
+CMR,Cameroon,Medium HDI,Middle Africa,48.0,2023,0.88,2024
+MDG,Madagascar,Low HDI,Eastern Africa,33.0,2023,1.03,2024
+PRY,Paraguay,High HDI,South America,79.0,2023,38.93,2022
+ARE,United Arab Emirates,Very High HDI,Western Asia,84.0,2023,29.92,2023
+PAN,Panama,Very High HDI,Central America,82.0,2023,16.25,2022
+HTI,Haiti,Medium HDI,Caribbean,44.0,2023,2.92,2022
+ARM,Armenia,High HDI,Western Asia,69.0,2023,33.6,2022
+TCD,Chad,Low HDI,Middle Africa,26.0,2023,0.8,2024
+SEN,Senegal,Low HDI,Western Africa,48.0,2023,1.24,2024
+EST,Estonia,Very High HDI,Northern Europe,79.0,2023,34.9,2023
+JOR,Jordan,High HDI,Western Asia,74.0,2023,32.62,2024
+RWA,Rwanda,Low HDI,Eastern Africa,59.0,2023,1.77,2024
+HND,Honduras,Medium HDI,Central America,64.0,2023,19.02,2023
+ALB,Albania,High HDI,Southern Europe,71.0,2023,18.79,2020
+BFA,Burkina Faso,Low HDI,Western Africa,47.0,2023,1.07,2024
+NIC,Nicaragua,Medium HDI,Central America,70.0,2023,9.08,2022
+KGZ,Kyrgyzstan,High HDI,South Central Asia,74.0,2023,15.45,2024
+SLV,El Salvador,Medium HDI,Central America,79.0,2023,16.16,2023
+CYP,Cyprus,Very High HDI,Southern Europe,76.0,2023,38.06,2023
+MKD,North Macedonia,High HDI,Southern Europe,69.0,2023,29.44,2022
+GIN,Guinea,Low HDI,Western Africa,43.0,2023,1.15,2024
+JAM,Jamaica,High HDI,Caribbean,74.0,2023,10.23,2024
+LAO,Lao People's Democratic Republic,Medium HDI,South-Eastern Asia,64.0,2023,3.77,2024
+BEN,Benin,Low HDI,Western Africa,38.0,2023,2.14,2024
+MNG,Mongolia,High HDI,Eastern Asia,70.0,2023,45.96,2024
+KWT,Kuwait,Very High HDI,Western Asia,84.0,2023,29.69,2022
+TTO,Trinidad and Tobago,Very High HDI,Caribbean,75.0,2023,41.57,2021
+OMN,Oman,Very High HDI,Western Asia,73.0,2023,21.37,2024
+MLT,Malta,Very High HDI,Southern Europe,82.0,2023,47.19,2023
+QAT,Qatar,Very High HDI,Western Asia,84.0,2023,31.36,2024
+SLE,Sierra Leone,Low HDI,Western Africa,48.0,2023,1.34,2022
+MNE,Montenegro,Very High HDI,Southern Europe,70.0,2023,27.85,2024
+NAM,Namibia,Medium HDI,Southern Africa,66.0,2023,5.58,2024
+LUX,Luxembourg,Very High HDI,Western Europe,83.0,2023,29.84,2017
+MUS,Mauritius,High HDI,Eastern Africa,75.0,2023,30.15,2023
+BWA,Botswana,High HDI,Southern Africa,60.0,2023,4.28,2024
+ISL,Iceland,Very High HDI,Northern Europe,90.0,2023,45.78,2024
+BHR,Bahrain,Very High HDI,Western Asia,78.0,2023,7.41,2020
+ERI,Eritrea,Low HDI,Eastern Africa,40.0,2023,0.89,2023
+FJI,Fiji,High HDI,Melanesia,69.0,2023,7.54,2023
+LSO,Lesotho,Low HDI,Southern Africa,55.0,2023,1.84,2024
+BHS,Bahamas,Very High HDI,Caribbean,80.0,2023,18.95,2017
+BRB,Barbados,Very High HDI,Caribbean,82.0,2023,23.98,2023
+SUR,Suriname,Medium HDI,South America,74.0,2023,13.07,2024
+BRN,Brunei Darussalam,Very High HDI,South-Eastern Asia,84.0,2023,21.79,2024
+SLB,Solomon Islands,Medium HDI,Melanesia,47.0,2023,2.87,2024
+BTN,Bhutan,Medium HDI,South Central Asia,69.0,2023,5.53,2022
+MDV,Maldives,High HDI,South Central Asia,71.0,2023,23.0,2021
+LCA,Saint Lucia,High HDI,Caribbean,75.0,2023,42.34,2020
+COM,Comoros,Medium HDI,Eastern Africa,52.0,2023,4.24,2022
+CPV,Cape Verde,Medium HDI,Western Africa,71.0,2023,7.3,2023

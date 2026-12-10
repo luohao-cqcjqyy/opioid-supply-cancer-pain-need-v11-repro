@@ -1,0 +1,106 @@
+{
+  "sample": {
+    "matched_countries": 175,
+    "positive_reporters": 138,
+    "zero_reporters": 37,
+    "regions_positive": 19
+  },
+  "need_primary_cases": 4433299.542,
+  "supply_b0_ome_sddd": 2398540151.555244,
+  "raw_12_substance_sddd": 5427896691.3299055,
+  "raw_to_dome_ratio": 2.263000136900101,
+  "primary_group_snr": [
+    {
+      "hdi_group": "Low HDI",
+      "n_countries": 33,
+      "need": 130601.71800000001,
+      "supply": 1732800.8412000008,
+      "need_share": 0.029459258676908955,
+      "supply_share": 0.0007224397890843857,
+      "snr": 0.02452335264127524
+    },
+    {
+      "hdi_group": "Medium HDI",
+      "n_countries": 38,
+      "need": 424144.152,
+      "supply": 14275210.832899978,
+      "need_share": 0.09567234245774768,
+      "supply_share": 0.005951624709573342,
+      "snr": 0.06220841422589597
+    },
+    {
+      "hdi_group": "High HDI",
+      "n_countries": 42,
+      "need": 1615966.11,
+      "supply": 192631775.33129978,
+      "need_share": 0.3645064121408289,
+      "supply_share": 0.0803120911719551,
+      "snr": 0.22033107922646397
+    },
+    {
+      "hdi_group": "Very High HDI",
+      "n_countries": 62,
+      "need": 2262587.5620000004,
+      "supply": 2189900364.5498433,
+      "need_share": 0.5103619867245145,
+      "supply_share": 0.9130138443293868,
+      "snr": 1.7889534645577307
+    }
+  ],
+  "baskets": [
+    {
+      "basket": "B0_DOME6",
+      "substances": "Pethidine;Codeine;Morphine;Oxycodone;Hydromorphone;Fentanyl",
+      "global_annual_ome_sddd": 2398540151.555244,
+      "vh_supply_share": 0.9130138443293868,
+      "vh_snr": 1.7889534645577307,
+      "low_snr": 0.024523352641275233,
+      "spearman_rho_vs_B0": 0.9999999999999999,
+      "p": 0.0
+    },
+    {
+      "basket": "B1_cancer_related",
+      "substances": "Morphine;Oxycodone;Hydromorphone;Fentanyl",
+      "global_annual_ome_sddd": 2353109052.645244,
+      "vh_supply_share": 0.9258584892488182,
+      "vh_snr": 1.8141211793435985,
+      "low_snr": 0.02111982928069381,
+      "spearman_rho_vs_B0": 0.9864515357975425,
+      "p": 9.558e-138
+    },
+    {
+      "basket": "B2_no_fentanyl",
+      "substances": "Pethidine;Codeine;Morphine;Oxycodone;Hydromorphone",
+      "global_annual_ome_sddd": 1472592574.2732449,
+      "vh_supply_share": 0.9047627562910849,
+      "vh_snr": 1.7727863356317364,
+      "low_snr": 0.025257080193840372,
+      "spearman_rho_vs_B0": 0.9279607251344443,
+      "p": 4.52e-76
+    },
+    {
+      "basket": "B3_morphine_oxy_hydro",
+      "substances": "Morphine;Oxycodone;Hydromorphone",
+      "global_annual_ome_sddd": 1427161475.3632448,
+      "vh_supply_share": 0.9256783953105217,
+      "vh_snr": 1.8137683044371966,
+      "low_snr": 0.019668695333864963,
+      "spearman_rho_vs_B0": 0.9233048568030804,
+      "p": 8.3e-74
+    }
+  ],
+  "zero_classes": {
+    "no_2024_statistical_submission": 23,
+    "statistics_submitted_zero_partial_DOME6": 14
+  },
+  "mc_need_cases_ci95": [
+    3892776.080173621,
+    4983162.115203561
+  ],
+  "mc_coverage_ratio_ci95": [
+    3.025950195502058,
+    30.332723364767638
+  ],
+  "external_validation_rho": 0.9618271383788626,
+  "wild_cluster_p": 0.016196760647870425
+}

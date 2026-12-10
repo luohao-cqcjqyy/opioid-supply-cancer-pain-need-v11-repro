@@ -1,0 +1,11 @@
+{
+  "source": "Harvard Dataverse IAHPC mirror of SHS_1990-2021 FINAL.tab (DOI 10.57687/FK2/NKSJTS); cancer = conditions 4+5, year 2021",
+  "n_matched_countries": 175,
+  "global_cancer_shs_2021": 17462004.772077,
+  "global_primary_need_cases": 4433299.542,
+  "ratio_shs_to_primary_need": 3.9388280910518723,
+  "spearman_rho": 0.9618271383788626,
+  "p": 2.729e-99,
+  "note": "Magnitude/ranking check only; SHS is a multi-symptom suffering construct and is not a cancer-pain case count.",
+  "DOME_percent_SHSNEED_status": "unavailable: primary repository HTTP 500; Harvard mirror contains SHS but no DOME field"
+}

@@ -1,0 +1,16 @@
+﻿country,iso3,hdi_group,pain_n,sdddpmpd,sddd_per_pain_per_year,annual_sddd,report_status
+China,CHN,High HDI,5250638,164.54,16.4,86110617,阳性报告
+India,IND,Medium HDI,1479242,15.65,5.28,7804493,阳性报告
+Japan,JPN,Very High HDI,1384534,821.42,27.47,38035069,阳性报告
+Indonesia,IDN,High HDI,502945,26.44,5.19,2611267,阳性报告
+Viet Nam,VNM,High HDI,179848,0.0,0.0,0,报告零消费
+Argentina,ARG,Very High HDI,179835,189.71,17.24,3100880,阳性报告
+Ukraine,UKR,High HDI,164018,61.01,5.97,979752,阳性报告
+Bangladesh,BGD,Medium HDI,159674,30.52,11.38,1816384,阳性报告
+Pakistan,PAK,Low HDI,157590,0.0,0.0,0,报告零消费
+Philippines,PHL,High HDI,156957,77.43,19.47,3055709,阳性报告
+Egypt,EGY,High HDI,142143,95.36,24.58,3494218,阳性报告
+Nigeria,NGA,Low HDI,130356,13.79,7.76,1011612,阳性报告
+Peru,PER,High HDI,85902,86.25,11.91,1023453,阳性报告
+Algeria,DZA,High HDI,82093,0.0,0.0,0,报告零消费
+Chile,CHL,Very High HDI,76946,0.0,0.0,0,报告零消费

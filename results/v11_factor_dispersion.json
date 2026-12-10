@@ -1,0 +1,64 @@
+{
+  "Morphine": {
+    "factors": {
+      "DOME": 1.0,
+      "ANZCA": 1.0,
+      "HKU": 1.0
+    },
+    "min": 1.0,
+    "max": 1.0,
+    "ratio_max_over_min": 1.0,
+    "sdlog_assumption": "observed guideline min-max treated as an approximate 95% range: sdlog = ln(max/min)/3.92",
+    "sdlog": 0.0
+  },
+  "Oxycodone": {
+    "factors": {
+      "DOME": 1.33,
+      "ANZCA": 1.5,
+      "HKU": 1.5
+    },
+    "min": 1.33,
+    "max": 1.5,
+    "ratio_max_over_min": 1.1278195488721805,
+    "sdlog_assumption": "observed guideline min-max treated as an approximate 95% range: sdlog = ln(max/min)/3.92",
+    "sdlog": 0.03068524639655664
+  },
+  "Hydromorphone": {
+    "factors": {
+      "DOME": 5.0,
+      "ANZCA": 5.0,
+      "HKU": 5.0
+    },
+    "min": 5.0,
+    "max": 5.0,
+    "ratio_max_over_min": 1.0,
+    "sdlog_assumption": "observed guideline min-max treated as an approximate 95% range: sdlog = ln(max/min)/3.92",
+    "sdlog": 0.0
+  },
+  "Codeine": {
+    "factors": {
+      "DOME": 0.417,
+      "ANZCA": 0.13,
+      "HKU": 0.15
+    },
+    "min": 0.13,
+    "max": 0.417,
+    "ratio_max_over_min": 3.2076923076923074,
+    "sdlog_assumption": "observed guideline min-max treated as an approximate 95% range: sdlog = ln(max/min)/3.92",
+    "sdlog": 0.2973346355467395
+  },
+  "Pethidine": {
+    "factors": {
+      "DOME": 0.25
+    },
+    "sdlog": 0.04862764275730864,
+    "sdlog_assumption": "no comparable route-matched guideline factor available; former +/-10% assumption retained and flagged"
+  },
+  "Fentanyl": {
+    "factors": {
+      "DOME": 83.33
+    },
+    "sdlog": 0.04862764275730864,
+    "sdlog_assumption": "no comparable route-matched guideline factor available; former +/-10% assumption retained and flagged"
+  }
+}

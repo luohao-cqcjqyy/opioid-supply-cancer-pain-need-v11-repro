@@ -1,0 +1,50 @@
+{
+  "Viet Nam": {
+    "n_STAT_rows_2024": 6,
+    "STAT_substances_2024": [
+      "Codeine",
+      "Fentanyl",
+      "Methadone",
+      "Morphine",
+      "Pethidine",
+      "Sufentanil"
+    ],
+    "STAT_positive_consumption_2024": [],
+    "STAT_positive_imports_2024": [
+      {
+        "substance": "Codeine",
+        "imports_kg": 6025.201
+      },
+      {
+        "substance": "Fentanyl",
+        "imports_kg": 0.732782
+      },
+      {
+        "substance": "Methadone",
+        "imports_kg": 760.5
+      },
+      {
+        "substance": "Morphine",
+        "imports_kg": 106.536
+      },
+      {
+        "substance": "Pethidine",
+        "imports_kg": 34.545
+      },
+      {
+        "substance": "Sufentanil",
+        "imports_kg": 0.010475
+      }
+    ],
+    "n_EST_rows_2024": 44,
+    "apparent_status_2024": "statistics_submitted_zero_partial_DOME6"
+  },
+  "Pakistan": {
+    "n_STAT_rows_2024": 0,
+    "STAT_substances_2024": [],
+    "STAT_positive_consumption_2024": [],
+    "STAT_positive_imports_2024": [],
+    "n_EST_rows_2024": 8,
+    "apparent_status_2024": "no_2024_statistical_submission"
+  }
+}

@@ -1,0 +1,143 @@
+[
+  {
+    "scenario": "base_60mg_90d",
+    "dose_mg_day": 60,
+    "days": 90,
+    "global_need_ome_sddd": 239398175.268,
+    "global_supply_ome_sddd": 2398540151.555244,
+    "global_supply_need_ratio": 10.019041076107372,
+    "global_unmet_ome_sddd": 0.0,
+    "by_hdi_group": [
+      {
+        "hdi_group": "Low HDI",
+        "n_countries": 33,
+        "need": 7052492.772,
+        "supply": 1732800.8412000008,
+        "need_share": 0.029459258676908955,
+        "supply_share": 0.0007224397890843857,
+        "snr": 0.02452335264127524
+      },
+      {
+        "hdi_group": "Medium HDI",
+        "n_countries": 38,
+        "need": 22903784.207999997,
+        "supply": 14275210.832899978,
+        "need_share": 0.09567234245774768,
+        "supply_share": 0.005951624709573342,
+        "snr": 0.06220841422589597
+      },
+      {
+        "hdi_group": "High HDI",
+        "n_countries": 42,
+        "need": 87262169.94,
+        "supply": 192631775.33129978,
+        "need_share": 0.3645064121408289,
+        "supply_share": 0.0803120911719551,
+        "snr": 0.22033107922646397
+      },
+      {
+        "hdi_group": "Very High HDI",
+        "n_countries": 62,
+        "need": 122179728.34799999,
+        "supply": 2189900364.5498433,
+        "need_share": 0.5103619867245144,
+        "supply_share": 0.9130138443293868,
+        "snr": 1.7889534645577312
+      }
+    ]
+  },
+  {
+    "scenario": "low_30mg_30d",
+    "dose_mg_day": 30,
+    "days": 30,
+    "global_need_ome_sddd": 39899695.878,
+    "global_supply_ome_sddd": 2398540151.555244,
+    "global_supply_need_ratio": 60.11424645664423,
+    "global_unmet_ome_sddd": 0.0,
+    "by_hdi_group": [
+      {
+        "hdi_group": "Low HDI",
+        "n_countries": 33,
+        "need": 1175415.4619999998,
+        "supply": 1732800.8412000008,
+        "need_share": 0.02945925867690895,
+        "supply_share": 0.0007224397890843857,
+        "snr": 0.02452335264127524
+      },
+      {
+        "hdi_group": "Medium HDI",
+        "n_countries": 38,
+        "need": 3817297.368,
+        "supply": 14275210.832899978,
+        "need_share": 0.0956723424577477,
+        "supply_share": 0.005951624709573342,
+        "snr": 0.062208414225895965
+      },
+      {
+        "hdi_group": "High HDI",
+        "n_countries": 42,
+        "need": 14543694.989999998,
+        "supply": 192631775.33129978,
+        "need_share": 0.36450641214082885,
+        "supply_share": 0.0803120911719551,
+        "snr": 0.220331079226464
+      },
+      {
+        "hdi_group": "Very High HDI",
+        "n_countries": 62,
+        "need": 20363288.058,
+        "supply": 2189900364.5498433,
+        "need_share": 0.5103619867245144,
+        "supply_share": 0.9130138443293868,
+        "snr": 1.7889534645577312
+      }
+    ]
+  },
+  {
+    "scenario": "high_120mg_180d",
+    "dose_mg_day": 120,
+    "days": 180,
+    "global_need_ome_sddd": 957592701.072,
+    "global_supply_ome_sddd": 2398540151.555244,
+    "global_supply_need_ratio": 2.504760269026843,
+    "global_unmet_ome_sddd": 0.0,
+    "by_hdi_group": [
+      {
+        "hdi_group": "Low HDI",
+        "n_countries": 33,
+        "need": 28209971.088,
+        "supply": 1732800.8412000008,
+        "need_share": 0.029459258676908955,
+        "supply_share": 0.0007224397890843857,
+        "snr": 0.02452335264127524
+      },
+      {
+        "hdi_group": "Medium HDI",
+        "n_countries": 38,
+        "need": 91615136.83199999,
+        "supply": 14275210.832899978,
+        "need_share": 0.09567234245774768,
+        "supply_share": 0.005951624709573342,
+        "snr": 0.06220841422589597
+      },
+      {
+        "hdi_group": "High HDI",
+        "n_countries": 42,
+        "need": 349048679.76,
+        "supply": 192631775.33129978,
+        "need_share": 0.3645064121408289,
+        "supply_share": 0.0803120911719551,
+        "snr": 0.22033107922646397
+      },
+      {
+        "hdi_group": "Very High HDI",
+        "n_countries": 62,
+        "need": 488718913.39199996,
+        "supply": 2189900364.5498433,
+        "need_share": 0.5103619867245144,
+        "supply_share": 0.9130138443293868,
+        "snr": 1.7889534645577312
+      }
+    ]
+  }
+]

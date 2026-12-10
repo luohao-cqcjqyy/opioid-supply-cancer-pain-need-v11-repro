@@ -1,0 +1,44 @@
+{
+  "n_countries_with_deaths": 175,
+  "global_death_need_cases_80pct": 15502404.800000003,
+  "rho_need_share_death_vs_prevalence": 0.9771562919838782,
+  "rho_percase_death_vs_prevalence": 0.9916271457699455,
+  "by_hdi_group": [
+    {
+      "hdi_group": "Low HDI",
+      "n_countries": 33,
+      "need": 863801.6,
+      "supply": 1732800.8412000008,
+      "need_share": 0.055720490539635494,
+      "supply_share": 0.0007224397890843857,
+      "snr": 0.012965424067300604
+    },
+    {
+      "hdi_group": "Medium HDI",
+      "n_countries": 38,
+      "need": 2252464.0,
+      "supply": 14275210.832899978,
+      "need_share": 0.14529771535832942,
+      "supply_share": 0.005951624709573342,
+      "snr": 0.04096158494230691
+    },
+    {
+      "hdi_group": "High HDI",
+      "n_countries": 42,
+      "need": 6581001.600000001,
+      "supply": 192631775.33129978,
+      "need_share": 0.4245148855872993,
+      "supply_share": 0.0803120911719551,
+      "snr": 0.18918557133949862
+    },
+    {
+      "hdi_group": "Very High HDI",
+      "n_countries": 62,
+      "need": 5805137.6000000015,
+      "supply": 2189900364.5498433,
+      "need_share": 0.37446690851473574,
+      "supply_share": 0.9130138443293868,
+      "snr": 2.438169631465469
+    }
+  ]
+}

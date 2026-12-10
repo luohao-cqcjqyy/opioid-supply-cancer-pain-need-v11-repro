@@ -1,0 +1,10 @@
+{
+  "beta_ols": 4.509362560828267,
+  "se_cr1_cluster": 1.2423059318823495,
+  "se_cr2_cluster": 1.3678492337873458,
+  "cr2_method": "Cameron-Gelbach-Miller CR2 sandwich with cluster leverage correction",
+  "leave_one_region_out": {
+    "n_fits": 19
+  },
+  "n_fits": 19
+}

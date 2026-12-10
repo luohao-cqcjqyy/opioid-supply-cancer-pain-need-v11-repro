@@ -1,0 +1,9 @@
+{
+  "method": "pairs cluster bootstrap, percentile CI; resampling unit = GLOBOCAN region",
+  "draws": 2000,
+  "ci95": [
+    1.700884668452547,
+    7.294352089704787
+  ],
+  "beta_hat": 4.509362560828267
+}

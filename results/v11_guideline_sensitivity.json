@@ -1,0 +1,164 @@
+{
+  "guidelines": {
+    "DOME": "Knaul et al., J Pain Symptom Manage 2025;69(2):204-215, Table 1 (local file data/dome/ome_factors.json)",
+    "ANZCA": "Faculty of Pain Medicine, ANZCA, PM01 Appendix 2 Opioid dose equivalence calculation table, June 2021 (https://www.anzca.edu.au/resources/professional-documents/standards-(1)/pm01-appendix-2-opioid-dose-equivalence.pdf)",
+    "HKU": "Pain Centre, University of Hong Kong, Opioid Equianalgesic Dose Conversion Table (https://pcpc.hku.hk/wp-content/uploads/2021/05/Opioid-Conversion-Table.pdf)",
+    "noncomparable_note": "Pethidine and fentanyl retain DOME factors in all scenarios: ANZCA lists pethidine only for parenteral use (0.4) and fentanyl per transdermal mcg/hour (3), and HKU lists pethidine only parenterally (0.4) and fentanyl parenterally (300). These are not the same route/basis as the mg-per-S-DDD DOME factors and cannot be substituted without changing the measurement construct.",
+    "HKU_hydromorphone_note": "The HKU table does not list hydromorphone; its DOME value (5.0) is held fixed in the HKU scenario and this is stated explicitly."
+  },
+  "scenarios": [
+    {
+      "guideline": "DOME",
+      "total_ome_sddd": 2398540151.555244,
+      "tonnes_ome": 239.8540151555244,
+      "n_positive": 138,
+      "group_metrics": {
+        "Low HDI": {
+          "n_countries": 33,
+          "supply_share_pct": 0.07224397890843857,
+          "need_share_pct": 2.9459258676908955,
+          "rsr": 0.024523352641275243,
+          "rsr_times_10_pct": 24.523352641275242
+        },
+        "Medium HDI": {
+          "n_countries": 38,
+          "supply_share_pct": 0.5951624709573342,
+          "need_share_pct": 9.567234245774769,
+          "rsr": 0.06220841422589597,
+          "rsr_times_10_pct": 62.20841422589597
+        },
+        "High HDI": {
+          "n_countries": 42,
+          "supply_share_pct": 8.03120911719551,
+          "need_share_pct": 36.450641214082886,
+          "rsr": 0.22033107922646397,
+          "rsr_times_10_pct": 220.33107922646397
+        },
+        "Very High HDI": {
+          "n_countries": 62,
+          "supply_share_pct": 91.30138443293869,
+          "need_share_pct": 51.036198672451455,
+          "rsr": 1.7889534645577307,
+          "rsr_times_10_pct": 1788.953464557731
+        }
+      },
+      "regression": {
+        "n": 138,
+        "clusters": 19,
+        "beta_log_hdi": 4.509362560828266,
+        "se_cr1_cluster": 1.2423059318823493,
+        "se_cr2_cluster": 1.3666257968223232,
+        "wild_cluster_p": 0.0193,
+        "wild_draws": 9999,
+        "wild_ci95_null": [
+          -3.93973770704904,
+          3.8770696944416376
+        ],
+        "covariate_coefficient": null,
+        "covariate_p": null
+      }
+    },
+    {
+      "guideline": "ANZCA",
+      "total_ome_sddd": 2487276119.3452435,
+      "tonnes_ome": 248.72761193452433,
+      "n_positive": 138,
+      "group_metrics": {
+        "Low HDI": {
+          "n_countries": 33,
+          "supply_share_pct": 0.06578296910721433,
+          "need_share_pct": 2.9459258676908955,
+          "rsr": 0.022330150880129573,
+          "rsr_times_10_pct": 22.330150880129572
+        },
+        "Medium HDI": {
+          "n_countries": 38,
+          "supply_share_pct": 0.5650476347836952,
+          "need_share_pct": 9.567234245774769,
+          "rsr": 0.05906070869261307,
+          "rsr_times_10_pct": 59.06070869261306
+        },
+        "High HDI": {
+          "n_countries": 42,
+          "supply_share_pct": 7.245913389332216,
+          "need_share_pct": 36.450641214082886,
+          "rsr": 0.1987869938082933,
+          "rsr_times_10_pct": 198.7869938082933
+        },
+        "Very High HDI": {
+          "n_countries": 62,
+          "supply_share_pct": 92.12325600677688,
+          "need_share_pct": 51.036198672451455,
+          "rsr": 1.8050571634071093,
+          "rsr_times_10_pct": 1805.0571634071093
+        }
+      },
+      "regression": {
+        "n": 138,
+        "clusters": 19,
+        "beta_log_hdi": 4.6789894902064,
+        "se_cr1_cluster": 1.2678843634784454,
+        "se_cr2_cluster": 1.3302602592182653,
+        "wild_cluster_p": 0.0183,
+        "wild_draws": 9999,
+        "wild_ci95_null": [
+          -4.10026896171522,
+          4.0135289454585035
+        ],
+        "covariate_coefficient": null,
+        "covariate_p": null
+      }
+    },
+    {
+      "guideline": "HKU",
+      "total_ome_sddd": 2489132403.945244,
+      "tonnes_ome": 248.9132403945244,
+      "n_positive": 138,
+      "group_metrics": {
+        "Low HDI": {
+          "n_countries": 33,
+          "supply_share_pct": 0.06600435069649041,
+          "need_share_pct": 2.9459258676908955,
+          "rsr": 0.022405299271236107,
+          "rsr_times_10_pct": 22.405299271236107
+        },
+        "Medium HDI": {
+          "n_countries": 38,
+          "supply_share_pct": 0.5654457698028342,
+          "need_share_pct": 9.567234245774769,
+          "rsr": 0.05910232312463295,
+          "rsr_times_10_pct": 59.102323124632946
+        },
+        "High HDI": {
+          "n_countries": 42,
+          "supply_share_pct": 7.298139515333549,
+          "need_share_pct": 36.450641214082886,
+          "rsr": 0.20021978413136599,
+          "rsr_times_10_pct": 200.21978413136597
+        },
+        "Very High HDI": {
+          "n_countries": 62,
+          "supply_share_pct": 92.07041036416712,
+          "need_share_pct": 51.036198672451455,
+          "rsr": 1.804021709278777,
+          "rsr_times_10_pct": 1804.0217092787768
+        }
+      },
+      "regression": {
+        "n": 138,
+        "clusters": 19,
+        "beta_log_hdi": 4.663369091559041,
+        "se_cr1_cluster": 1.2659936573162545,
+        "se_cr2_cluster": 1.3755127826509064,
+        "wild_cluster_p": 0.0184,
+        "wild_draws": 9999,
+        "wild_ci95_null": [
+          -4.084673857835584,
+          3.996881491303676
+        ],
+        "covariate_coefficient": null,
+        "covariate_p": null
+      }
+    }
+  ]
+}

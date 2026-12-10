@@ -1,0 +1,5 @@
+﻿hdi_group,n_countries,pain_n,pain_share_pct,annual_sddd,supply_share_pct,supply_to_need_ratio,weighted_sdddpmpd,sddd_per_pain_per_year,n_zero_reporters
+Low HDI,33,691414,2.88,2370031,0.04,0.015,5.9,3.43,17
+Medium HDI,38,2200691,9.16,18761618,0.35,0.038,24.8,8.53,10
+High HDI,42,8343305,34.71,286067581,5.27,0.152,274.7,34.29,8
+Very High HDI,62,12801475,53.26,5120697461,94.34,1.771,8672.6,400.01,2

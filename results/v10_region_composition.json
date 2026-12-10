@@ -1,0 +1,33 @@
+{
+  "n_clusters_positive": 19,
+  "region_sizes": {
+    "Australia/New Zealand": 2,
+    "Melanesia": 2,
+    "Northern America": 2,
+    "Middle Africa": 3,
+    "Northern Africa": 3,
+    "Southern Africa": 4,
+    "Eastern Asia": 4,
+    "Central America": 7,
+    "Western Europe": 7,
+    "Caribbean": 8,
+    "South-Eastern Asia": 8,
+    "South Central Asia": 9,
+    "Western Africa": 9,
+    "Eastern Europe": 9,
+    "South America": 10,
+    "Northern Europe": 10,
+    "Eastern Africa": 12,
+    "Southern Europe": 13,
+    "Western Asia": 16
+  },
+  "min_region_n": 2,
+  "max_region_n": 16,
+  "regions_with_n_below_3": [
+    "Australia/New Zealand",
+    "Melanesia",
+    "Northern America"
+  ],
+  "singleton_regions_positive": [],
+  "note": "Polynesia is the only singleton region in the full 175-country sample and has no positive reporter; among positive reporters the smallest region has 2 countries."
+}

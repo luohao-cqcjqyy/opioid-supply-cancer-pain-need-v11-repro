@@ -1,0 +1,14 @@
+{
+  "unit_definition": "1 OME-SDDD = 100 mg oral morphine equivalent",
+  "formula": "OME-SDDDpmpd = S-DDDpmpd * (mg_per_SDDD / 100 mg) * DOME_factor",
+  "worked_example_country": "Albania",
+  "worked_example_substance": "Morphine",
+  "S_DDDpmpd": 24.7259109001801,
+  "mg_per_SDDD": 100.0,
+  "DOME_factor": 1.0,
+  "computed_OME_SDDDpmpd": 24.7259109001801,
+  "arithmetic": "24.7259 * (100.0/100) * 1.0 = 24.7259 OME-SDDD per million population per day",
+  "global_annual_OME_SDDD": 2398540151.555244,
+  "global_annual_tonnes_OME_equivalent": 239.8540151555244,
+  "tonnes_formula": "tonnes = OME-SDDD/year * 100 mg / 1e9 mg per tonne = OME-SDDD/year / 1e7"
+}

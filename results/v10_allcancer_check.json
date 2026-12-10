@@ -1,0 +1,8 @@
+{
+  "source": "GLOBOCAN 2024 API v3, sex=0, type=2, prev_time=1, cancer_code=39 (All cancers)",
+  "n_countries": 175,
+  "site_sum_total": 14487907.0,
+  "allcancer_total": 14487907.0,
+  "max_abs_country_difference": 0.0,
+  "conclusion": "All-cancer row equals sum of site-specific rows exactly; primary denominator numbers unchanged."
+}

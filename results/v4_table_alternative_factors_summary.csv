@@ -1,0 +1,8 @@
+﻿metric,value
+dome_total_annual_ome_sddd,2398540151.555244
+alt_total_annual_ome_sddd,2487276119.3452435
+alt_vs_dome_ratio,1.0369958233688363
+spearman_percase_dome_vs_alt,0.9956208945886768
+spearman_need_vs_alt_supply,0.837283584747562
+spearman_need_vs_dome_supply,0.8389868238700058
+top10_overlap,9.0

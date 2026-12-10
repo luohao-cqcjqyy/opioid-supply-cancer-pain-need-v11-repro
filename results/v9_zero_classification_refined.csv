@@ -1,0 +1,38 @@
+﻿country,iso3,incb_name,hdi_group,region,need_primary,n_stat_rows_2024,n_non_DOME_positive,non_DOME_positive_substances,n_DOME6_positive,classification
+Viet Nam,VNM,Viet Nam,High HDI,South-Eastern Asia,35027.514,6,0,,0,submitted_zero_all_INCB12
+Pakistan,PAK,Pakistan,Low HDI,South Central Asia,29692.71,0,0,,0,no_2024_statistical_submission
+Algeria,DZA,Algeria,High HDI,Northern Africa,15248.898,3,0,,0,submitted_zero_all_INCB12
+Chile,CHL,Chile,Very High HDI,South America,13418.1,6,0,,0,submitted_zero_all_INCB12
+"Congo, Democratic Republic of",COD,Democratic Republic of the Congo,Low HDI,Middle Africa,9974.07,4,0,,0,submitted_zero_all_INCB12
+Kazakhstan,KAZ,Kazakhstan,Very High HDI,South Central Asia,6474.0419999999995,0,0,,0,no_2024_statistical_submission
+Sudan,SDN,Sudan,Low HDI,Northern Africa,6242.094,3,0,,0,submitted_zero_all_INCB12
+Malawi,MWI,Malawi,Low HDI,Eastern Africa,3628.854,0,0,,0,no_2024_statistical_submission
+Afghanistan,AFG,Afghanistan,Low HDI,South Central Asia,3723.714,3,0,,0,submitted_zero_all_INCB12
+Cambodia,KHM,Cambodia,Medium HDI,South-Eastern Asia,3819.798,0,0,,0,no_2024_statistical_submission
+Republic of Moldova,MDA,Republic of Moldova,High HDI,Eastern Europe,2374.56,0,0,,0,no_2024_statistical_submission
+Papua New Guinea,PNG,Papua New Guinea,Medium HDI,Melanesia,2293.776,0,0,,0,no_2024_statistical_submission
+Niger,NER,Niger,Low HDI,Western Africa,2113.848,0,0,,0,no_2024_statistical_submission
+Mali,MLI,Mali,Low HDI,Western Africa,1811.214,0,0,,0,no_2024_statistical_submission
+Libya,LBY,Libya,High HDI,Northern Africa,1636.182,0,0,,0,no_2024_statistical_submission
+Tajikistan,TJK,Tajikistan,Medium HDI,South Central Asia,1573.758,4,0,,0,submitted_zero_all_INCB12
+Turkmenistan,TKM,Turkmenistan,High HDI,South Central Asia,1573.452,0,0,,0,no_2024_statistical_submission
+Somalia,SOM,Somalia,Low HDI,Eastern Africa,1209.006,0,0,,0,no_2024_statistical_submission
+Togo,TGO,Togo,Low HDI,Western Africa,1152.396,3,0,,0,submitted_zero_all_INCB12
+Burundi,BDI,Burundi,Low HDI,Eastern Africa,1061.514,4,0,,0,submitted_zero_all_INCB12
+South Sudan,SSD,South Sudan,Low HDI,Eastern Africa,975.222,0,0,,0,no_2024_statistical_submission
+"Congo, Republic of",COG,Congo,Medium HDI,Middle Africa,625.77,0,0,,0,no_2024_statistical_submission
+Liberia,LBR,Liberia,Low HDI,Western Africa,595.782,3,0,,0,submitted_zero_all_INCB12
+Mauritania,MRT,Mauritania,Low HDI,Western Africa,594.252,1,0,,0,submitted_zero_all_INCB12
+Central African Republic,CAF,Central African Republic,Low HDI,Middle Africa,314.87399999999997,0,0,,0,no_2024_statistical_submission
+Gabon,GAB,Gabon,Medium HDI,Middle Africa,326.808,4,0,,0,submitted_zero_all_INCB12
+Guyana,GUY,Guyana,High HDI,South America,279.68399999999997,4,0,,0,submitted_zero_all_INCB12
+The Republic of the Gambia,GMB,Gambia,Low HDI,Western Africa,288.252,0,0,,0,no_2024_statistical_submission
+Timor-Leste,TLS,Timor-Leste,Medium HDI,South-Eastern Asia,279.072,0,0,,0,no_2024_statistical_submission
+Guinea-Bissau,GNB,Guinea-Bissau,Low HDI,Western Africa,214.506,0,0,,0,no_2024_statistical_submission
+Equatorial Guinea,GNQ,Equatorial Guinea,Medium HDI,Middle Africa,242.352,0,0,,0,no_2024_statistical_submission
+Eswatini,SWZ,Eswatini,Medium HDI,Southern Africa,212.058,0,0,,0,no_2024_statistical_submission
+Djibouti,DJI,Djibouti,Low HDI,Eastern Africa,166.77,0,0,,0,no_2024_statistical_submission
+Belize,BLZ,Belize,High HDI,Central America,82.314,0,0,,0,no_2024_statistical_submission
+Samoa,WSM,Samoa,High HDI,Polynesia,74.358,4,0,,0,submitted_zero_all_INCB12
+Vanuatu,VUT,Vanuatu,Medium HDI,Melanesia,69.15599999999999,0,0,,0,no_2024_statistical_submission
+Sao Tome and Principe,STP,Sao Tome and Principe,Medium HDI,Western Africa,20.502,0,0,,0,no_2024_statistical_submission

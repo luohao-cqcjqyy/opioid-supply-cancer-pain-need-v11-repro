@@ -1,0 +1,61 @@
+{
+  "seed": 20261206,
+  "matched_countries": 175,
+  "zero_reported_countries": 37,
+  "supply_metric": "annual_ome_sddd",
+  "supply_metric_available": true,
+  "site_weighted_need_available": true,
+  "dome_data_available": false,
+  "primary_need_total": 4433300,
+  "annual_supply_total": 2398540151.56,
+  "need_q75_threshold": 11970,
+  "cluster_A_low_supply_cut": 124.0801,
+  "cluster_overlap": {
+    "old_n": 15,
+    "new_A_n": 14,
+    "new_B_n": 4,
+    "old_in_A_n": 11,
+    "old_in_B_n": 4,
+    "old_in_A_or_B_n": 15,
+    "A_iso": [
+      "ARG",
+      "BGD",
+      "CHN",
+      "COL",
+      "EGY",
+      "IDN",
+      "IND",
+      "JPN",
+      "MMR",
+      "NGA",
+      "PER",
+      "PHL",
+      "UKR",
+      "VEN"
+    ],
+    "B_iso": [
+      "CHL",
+      "DZA",
+      "PAK",
+      "VNM"
+    ],
+    "old_only_iso": []
+  },
+  "morans_i": {
+    "n": 138,
+    "moran_i": 0.3609,
+    "p_perm": 0.001,
+    "weights": "GLOBOCAN region binary; not national-border adjacency"
+  },
+  "dome_convergence": {
+    "status": "unavailable",
+    "reason": "DOME country-level data not found or not verified"
+  },
+  "regression_r2": 0.6068,
+  "regression_n": 138,
+  "inputs": {
+    "ome_factors": "C:\\Users\\63509\\WorkBuddy\\2026-11-29-20-37-57\\gbd_globocan\\data\\dome\\ome_factors.json",
+    "site_weights": "C:\\Users\\63509\\WorkBuddy\\2026-11-29-20-37-57\\gbd_globocan\\data\\pain_prevalence\\site_weights.json",
+    "dome_country": null
+  }
+}

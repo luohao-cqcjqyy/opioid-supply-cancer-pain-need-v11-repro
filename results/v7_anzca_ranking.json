@@ -1,0 +1,43 @@
+{
+  "top10_base": [
+    "Greece",
+    "Israel",
+    "Austria",
+    "Spain",
+    "Germany",
+    "Canada",
+    "The Netherlands",
+    "Switzerland",
+    "United Kingdom",
+    "Belgium"
+  ],
+  "top10_alt": [
+    "Greece",
+    "Israel",
+    "Austria",
+    "Spain",
+    "Germany",
+    "Canada",
+    "United Kingdom",
+    "The Netherlands",
+    "Switzerland",
+    "United States of America"
+  ],
+  "shared": [
+    "Austria",
+    "Canada",
+    "Germany",
+    "Greece",
+    "Israel",
+    "Spain",
+    "Switzerland",
+    "The Netherlands",
+    "United Kingdom"
+  ],
+  "changed": [
+    "Belgium",
+    "United States of America"
+  ],
+  "spearman_rho": 0.9978321902789896,
+  "relative_level_change_pct": 3.6995823368836334
+}

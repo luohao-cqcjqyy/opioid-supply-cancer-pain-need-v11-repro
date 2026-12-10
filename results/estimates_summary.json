@@ -1,0 +1,203 @@
+{
+  "data_source": "GLOBOCAN 2024 (canapi.iarc.who.int/api/globocan/v3/2024)",
+  "data_version": "2024",
+  "extract_date": "2026-12-06",
+  "n_countries": 176,
+  "global_prev5_all_cancers": 54033405,
+  "pain_param_main": {
+    "p": 0.445,
+    "lo": 0.411,
+    "hi": 0.479,
+    "source": "Snijders 2022"
+  },
+  "pain_param_modsev": {
+    "p": 0.306,
+    "lo": 0.269,
+    "hi": 0.344,
+    "source": "Snijders 2022"
+  },
+  "mc_prior": {
+    "alpha": 364.79,
+    "beta": 454.96,
+    "median": 0.4449,
+    "ci_low": 0.4112,
+    "ci_high": 0.4787,
+    "n_sim": 20000
+  },
+  "global_pain_n": 24044868,
+  "global_pain_ci_low": 22207726,
+  "global_pain_ci_high": 25882001,
+  "global_modsev_pain_n": 16534223,
+  "global_pain_using_1yr_prev": 6449286,
+  "global_pain_using_3yr_prev": 16284305,
+  "global_prev1": 14492785,
+  "global_prev3": 36593941,
+  "hdi_groups": [
+    {
+      "hdi_group": "Low HDI",
+      "n_countries": 33,
+      "prev5_total": 1553741,
+      "pain_total": 691414,
+      "pain_ci_low": 638587,
+      "pain_ci_high": 744242,
+      "pain_per_100k_prev": 44500.0,
+      "share_of_global_pain_pct": 2.88,
+      "mean_hdi": 0.478,
+      "median_hdi": 0.487
+    },
+    {
+      "hdi_group": "Medium HDI",
+      "n_countries": 38,
+      "prev5_total": 4945369,
+      "pain_total": 2200691,
+      "pain_ci_low": 2032548,
+      "pain_ci_high": 2368831,
+      "pain_per_100k_prev": 44500.0,
+      "share_of_global_pain_pct": 9.15,
+      "mean_hdi": 0.622,
+      "median_hdi": 0.613
+    },
+    {
+      "hdi_group": "High HDI",
+      "n_countries": 43,
+      "prev5_total": 18766934,
+      "pain_total": 8351288,
+      "pain_ci_low": 7713208,
+      "pain_ci_high": 8989360,
+      "pain_per_100k_prev": 44500.0,
+      "share_of_global_pain_pct": 34.73,
+      "mean_hdi": 0.746,
+      "median_hdi": 0.744
+    },
+    {
+      "hdi_group": "Very High HDI",
+      "n_countries": 62,
+      "prev5_total": 28767361,
+      "pain_total": 12801475,
+      "pain_ci_low": 11823383,
+      "pain_ci_high": 13779568,
+      "pain_per_100k_prev": 44500.0,
+      "share_of_global_pain_pct": 53.24,
+      "mean_hdi": 0.885,
+      "median_hdi": 0.893
+    }
+  ],
+  "association": {
+    "n_countries": 176,
+    "spearman_hdi_vs_pain_per100k": 0.9179,
+    "p_value_burden": 1.664308765185429e-204,
+    "spearman_hdi_vs_prev5_asr": 0.896,
+    "p_value_prev": 4.0109039049895866e-156,
+    "note": "Spearman秩相关，生态学设计；p值用大样本t分布正态近似。HDI来自GLOBOCAN官方populations元数据。"
+  },
+  "sensitivity": [
+    {
+      "param": "main_snijders_2022",
+      "pmid": "36765547",
+      "desc": "全球癌痛总体患病率(2014-2021文献)",
+      "prevalence": 0.445,
+      "ci_low": 0.411,
+      "ci_high": 0.479,
+      "global_pain_n": 24044865,
+      "global_pain_low": 22207729,
+      "global_pain_high": 25882001
+    },
+    {
+      "param": "moderate_severe",
+      "pmid": "36765547",
+      "desc": "中重度癌痛患病率",
+      "prevalence": 0.306,
+      "ci_low": 0.269,
+      "ci_high": 0.344,
+      "global_pain_n": 16534222,
+      "global_pain_low": 14534986,
+      "global_pain_high": 18587491
+    },
+    {
+      "param": "survivors_haenen_2022",
+      "pmid": "36574040",
+      "desc": "实体瘤治愈后幸存者疼痛患病率",
+      "prevalence": 0.47,
+      "ci_low": 0.39,
+      "ci_high": 0.55,
+      "global_pain_n": 25395700,
+      "global_pain_low": 21073028,
+      "global_pain_high": 29718373
+    },
+    {
+      "param": "africa_tadesse_2026",
+      "pmid": "41978632",
+      "desc": "非洲癌痛患病率(区域敏感性)",
+      "prevalence": 0.76,
+      "ci_low": 0.71,
+      "ci_high": 0.81,
+      "global_pain_n": 41065388,
+      "global_pain_low": 38363718,
+      "global_pain_high": 43767058
+    },
+    {
+      "param": "umbrella_after_tx",
+      "pmid": "39972435",
+      "desc": "治疗后疼痛(伞形综述)",
+      "prevalence": 0.3977,
+      "ci_low": 0.3184,
+      "ci_high": 0.477,
+      "global_pain_n": 21489085,
+      "global_pain_low": 17204236,
+      "global_pain_high": 25773934
+    },
+    {
+      "param": "umbrella_during_tx",
+      "pmid": "39972435",
+      "desc": "治疗中疼痛(伞形综述)",
+      "prevalence": 0.5134,
+      "ci_low": 0.4001,
+      "ci_high": 0.6267,
+      "global_pain_n": 27740750,
+      "global_pain_low": 21618765,
+      "global_pain_high": 33862735
+    }
+  ],
+  "top10_by_pain_n": [
+    {
+      "country": "China",
+      "pain_n": 5250638
+    },
+    {
+      "country": "United States of America",
+      "pain_n": 3591049
+    },
+    {
+      "country": "India",
+      "pain_n": 1479242
+    },
+    {
+      "country": "Japan",
+      "pain_n": 1384534
+    },
+    {
+      "country": "Germany",
+      "pain_n": 812017
+    },
+    {
+      "country": "Russian Federation",
+      "pain_n": 774789
+    },
+    {
+      "country": "Brazil",
+      "pain_n": 703286
+    },
+    {
+      "country": "United Kingdom",
+      "pain_n": 662596
+    },
+    {
+      "country": "Italy",
+      "pain_n": 593502
+    },
+    {
+      "country": "France (metropolitan)",
+      "pain_n": 581971
+    }
+  ]
+}

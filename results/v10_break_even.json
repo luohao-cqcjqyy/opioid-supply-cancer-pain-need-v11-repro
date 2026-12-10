@@ -1,0 +1,22 @@
+{
+  "Low HDI": {
+    "rsr": 0.02452335264127524,
+    "break_even_1_over_rsr": 40.77745871977148,
+    "feasible": false
+  },
+  "Medium HDI": {
+    "rsr": 0.06220841422589597,
+    "break_even_1_over_rsr": 16.074995841699536,
+    "feasible": false
+  },
+  "High HDI": {
+    "rsr": 0.22033107922646397,
+    "break_even_1_over_rsr": 4.538624344376606,
+    "feasible": false
+  },
+  "Very High HDI": {
+    "rsr": 1.7889534645577307,
+    "break_even_1_over_rsr": 0.55898603279053,
+    "feasible": true
+  }
+}

@@ -1,0 +1,3 @@
+﻿group,n,median_hdi,mean_hdi,median_need,total_need,n_low_hdi,n_very_high_hdi
+positive reporters,138,0.7725,0.7536666666666668,4279.257,4283888.3100000005,16,60
+apparent zero reporters,37,0.568,0.5854594594594595,1152.396,149411.23200000002,17,2

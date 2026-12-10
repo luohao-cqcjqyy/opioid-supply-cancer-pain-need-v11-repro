@@ -1,0 +1,8 @@
+{
+  "covariate": "GDP per capita (2021), SHS repository, exploratory only",
+  "n": 135,
+  "log_gdp_coef": 0.48673840240062244,
+  "log_gdp_cluster_p": 0.2059,
+  "delta_r2": 0.013350766085422627,
+  "ATLANTES_2025_status": "country-level indicator file not publicly retrievable at analysis date; not used in statistical models"
+}

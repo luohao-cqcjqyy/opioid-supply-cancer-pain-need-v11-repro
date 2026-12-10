@@ -1,0 +1,9 @@
+{
+  "note": "Methadone is absent from the INCB 12-substance analgesic table and was not included; INCB does not distinguish transdermal from other fentanyl formulations.",
+  "dome_definition_caveat": "DOME originally filters clinically appropriate opioids procured; this analysis applies DOME conversion factors to reported consumption and does not apply indication-level filtering.",
+  "vh_fentanyl_share_pct": 39.159473281921564,
+  "vh_codeine_share_pct": 0.3757662751789866,
+  "vh_pethidine_share_pct": 0.13815537222497865,
+  "vh_morphine_share_pct": 13.333664028284101,
+  "ordering_flips": false
+}

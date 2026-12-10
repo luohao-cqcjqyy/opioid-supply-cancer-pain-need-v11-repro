@@ -1,0 +1,11 @@
+﻿metric,value
+n_bootstrap_success,1000.0
+coef_mean,4.914937538454947
+coef_sd,1.964658478606051
+coef_q2.5,1.1467366441151734
+coef_q50,4.760085299510381
+coef_q97.5,8.856870367941829
+frac_positive,0.996
+frac_p_lt_0.05,0.581
+full_sample_coef,4.290961604179286
+full_sample_p,0.03516990555423147

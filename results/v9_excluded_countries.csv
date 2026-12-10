@@ -1,0 +1,12 @@
+﻿iso3,gLOBOCAN_label,gLOBOCAN_area,hdi_value,hdi_label,in_INCB_2024_table,reason
+GUF,French Guyana,South America,,,False,no UNDP HDI value in GLOBOCAN country list; no INCB 2024 country match
+PYF,French Polynesia,Polynesia,,,True,no UNDP HDI value in GLOBOCAN country list
+PSE,Gaza Strip and West Bank,Western Asia,0.716,High HDI,False,no INCB 2024 country match
+GLP,"France, Guadeloupe",Caribbean,,,False,no UNDP HDI value in GLOBOCAN country list; no INCB 2024 country match
+GUM,Guam,Micronesia,,,False,no UNDP HDI value in GLOBOCAN country list; no INCB 2024 country match
+PRK,"Korea, Democratic People's Republic of",Eastern Asia,,,False,no UNDP HDI value in GLOBOCAN country list; no INCB 2024 country match
+MTQ,"France, Martinique",Caribbean,,,False,no UNDP HDI value in GLOBOCAN country list; no INCB 2024 country match
+CUW,Curaçao,Caribbean,,,True,no UNDP HDI value in GLOBOCAN country list
+NCL,New Caledonia,Melanesia,,,True,no UNDP HDI value in GLOBOCAN country list
+PRI,Puerto Rico,Caribbean,,,False,no UNDP HDI value in GLOBOCAN country list; no INCB 2024 country match
+REU,"France, La Réunion",Eastern Africa,,,False,no UNDP HDI value in GLOBOCAN country list; no INCB 2024 country match

@@ -1,0 +1,96 @@
+{
+  "zero_reporters": {
+    "n_zero": 37,
+    "n_positive": 138,
+    "zero_pain_n": 791759,
+    "zero_share_of_pain_pct": 3.29,
+    "zero_median_hdi": 0.568,
+    "positive_median_hdi": 0.772,
+    "zero_median_pain_n": 5995,
+    "positive_median_pain_n": 22188,
+    "zero_top_regions": [
+      {
+        "globocan_region": "Western Africa",
+        "n_zero_reported": 8
+      },
+      {
+        "globocan_region": "South Central Asia",
+        "n_zero_reported": 5
+      },
+      {
+        "globocan_region": "Middle Africa",
+        "n_zero_reported": 5
+      },
+      {
+        "globocan_region": "Eastern Africa",
+        "n_zero_reported": 5
+      },
+      {
+        "globocan_region": "South-Eastern Asia",
+        "n_zero_reported": 3
+      }
+    ]
+  },
+  "baseline_snr_by_hdi": {
+    "Low HDI": 0.015,
+    "Medium HDI": 0.038,
+    "High HDI": 0.152,
+    "Very High HDI": 1.771
+  },
+  "attribution": [
+    {
+      "hdi_group": "Low HDI",
+      "baseline_snr": 0.015,
+      "break_even_cancer_attribution_fraction": ">1",
+      "snr_if_50pct_attributed": 0.008,
+      "snr_if_25pct_attributed": 0.004,
+      "snr_if_10pct_attributed": 0.002
+    },
+    {
+      "hdi_group": "Medium HDI",
+      "baseline_snr": 0.038,
+      "break_even_cancer_attribution_fraction": ">1",
+      "snr_if_50pct_attributed": 0.019,
+      "snr_if_25pct_attributed": 0.009,
+      "snr_if_10pct_attributed": 0.004
+    },
+    {
+      "hdi_group": "High HDI",
+      "baseline_snr": 0.152,
+      "break_even_cancer_attribution_fraction": ">1",
+      "snr_if_50pct_attributed": 0.076,
+      "snr_if_25pct_attributed": 0.038,
+      "snr_if_10pct_attributed": 0.015
+    },
+    {
+      "hdi_group": "Very High HDI",
+      "baseline_snr": 1.771,
+      "break_even_cancer_attribution_fraction": 0.5645,
+      "snr_if_50pct_attributed": 0.886,
+      "snr_if_25pct_attributed": 0.443,
+      "snr_if_10pct_attributed": 0.177
+    }
+  ],
+  "high_hdi_heterogeneity": [
+    {
+      "hdi_group": "High HDI",
+      "n_countries": 42,
+      "median_sddd_per_pain": 15.82,
+      "q25_sddd_per_pain": 5.03,
+      "q75_sddd_per_pain": 34.38,
+      "n_below_10_sddd_per_pain": 17,
+      "n_zero_reported": 8,
+      "pain_n_in_countries_below_10": 1122394
+    },
+    {
+      "hdi_group": "Very High HDI",
+      "n_countries": 62,
+      "median_sddd_per_pain": 105.57,
+      "q25_sddd_per_pain": 41.67,
+      "q75_sddd_per_pain": 231.29,
+      "n_below_10_sddd_per_pain": 4,
+      "n_zero_reported": 2,
+      "pain_n_in_countries_below_10": 134937
+    }
+  ]
+}

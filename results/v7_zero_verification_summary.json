@@ -1,0 +1,79 @@
+{
+  "n_zero_reported": 37,
+  "by_class": {
+    "no_2024_statistical_submission": 23,
+    "statistics_submitted_zero_partial_DOME6": 14
+  },
+  "need_by_class": {
+    "no_2024_statistical_submission": 60118.29,
+    "statistics_submitted_zero_partial_DOME6": 89292.942
+  },
+  "by_hdi_group": {
+    "no_2024_statistical_submission": {
+      "High HDI": 4,
+      "Low HDI": 10,
+      "Medium HDI": 8,
+      "Very High HDI": 1
+    },
+    "statistics_submitted_zero_partial_DOME6": {
+      "High HDI": 4,
+      "Low HDI": 7,
+      "Medium HDI": 2,
+      "Very High HDI": 1
+    }
+  },
+  "focus_countries": [
+    {
+      "country": "Viet Nam",
+      "incb_name": "Viet Nam",
+      "iso3": "VNM",
+      "hdi_group": "High HDI",
+      "region": "South-Eastern Asia",
+      "need_primary": 35027.514,
+      "n_stat_rows_2024": 6,
+      "n_DOME6_with_stat_rows": 4,
+      "DOME6_stat_nonzero": "",
+      "ALL12_stat_nonzero": "",
+      "classification": "statistics_submitted_zero_partial_DOME6"
+    },
+    {
+      "country": "Pakistan",
+      "incb_name": "Pakistan",
+      "iso3": "PAK",
+      "hdi_group": "Low HDI",
+      "region": "South Central Asia",
+      "need_primary": 29692.71,
+      "n_stat_rows_2024": 0,
+      "n_DOME6_with_stat_rows": 0,
+      "DOME6_stat_nonzero": "",
+      "ALL12_stat_nonzero": "",
+      "classification": "no_2024_statistical_submission"
+    },
+    {
+      "country": "Algeria",
+      "incb_name": "Algeria",
+      "iso3": "DZA",
+      "hdi_group": "High HDI",
+      "region": "Northern Africa",
+      "need_primary": 15248.898,
+      "n_stat_rows_2024": 3,
+      "n_DOME6_with_stat_rows": 2,
+      "DOME6_stat_nonzero": "",
+      "ALL12_stat_nonzero": "",
+      "classification": "statistics_submitted_zero_partial_DOME6"
+    },
+    {
+      "country": "Chile",
+      "incb_name": "Chile",
+      "iso3": "CHL",
+      "hdi_group": "Very High HDI",
+      "region": "South America",
+      "need_primary": 13418.1,
+      "n_stat_rows_2024": 6,
+      "n_DOME6_with_stat_rows": 3,
+      "DOME6_stat_nonzero": "",
+      "ALL12_stat_nonzero": "",
+      "classification": "statistics_submitted_zero_partial_DOME6"
+    }
+  ]
+}

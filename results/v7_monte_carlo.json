@@ -1,0 +1,38 @@
+{
+  "draws": 5000,
+  "seed": 20261206,
+  "assumptions": {
+    "pain_proportion": "Normal(0.306, SD derived from 95% CI 26.9-34.4), truncated 20-50%",
+    "GLOBOCAN_prevalence": "country-specific lognormal SD derived from summed site-specific 95% UIs",
+    "DOME_factors": "lognormal with 95% interval +/-10% around Table 1 values (assumption; no published CI)",
+    "dose_days": "uniform 30-120 mg/day and 30-180 days/year"
+  },
+  "need_cases": {
+    "median": 4435438.342578101,
+    "ci95": [
+      3892776.080173621,
+      4983162.115203561
+    ]
+  },
+  "supply_ome_sddd": {
+    "median": 2400909669.894866,
+    "ci95": [
+      2278812593.1996527,
+      2533111523.9820547
+    ]
+  },
+  "need_ome_sddd": {
+    "median": 306811515.0761643,
+    "ci95": [
+      79078672.81389134,
+      790014220.1523606
+    ]
+  },
+  "supply_need_ratio": {
+    "median": 7.841371582810573,
+    "ci95": [
+      3.025950195502058,
+      30.332723364767638
+    ]
+  }
+}

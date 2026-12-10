@@ -1,0 +1,87 @@
+{
+  "models": {
+    "base": {
+      "n": 138,
+      "clusters": 19,
+      "beta_log_hdi": 4.509362560828267,
+      "se_cr1_cluster": 1.2423059318823495,
+      "se_cr2_cluster": 1.3678492337873458,
+      "wild_cluster_p": 0.0193,
+      "wild_draws": 9999,
+      "wild_ci95_null": [
+        -3.9397377070490407,
+        3.8770696944416376
+      ],
+      "covariate_coefficient": null,
+      "covariate_p": null
+    },
+    "plus_uhc": {
+      "n": 138,
+      "clusters": 19,
+      "beta_log_hdi": 1.6453050459663459,
+      "se_cr1_cluster": 1.9364861959311135,
+      "se_cr2_cluster": 2.112968977141386,
+      "wild_cluster_p": 0.363,
+      "wild_draws": 9999,
+      "wild_ci95_null": [
+        -3.371259222953045,
+        3.303231269800898
+      ],
+      "covariate_coefficient": 0.04797962142811988,
+      "covariate_p": 0.0172
+    },
+    "plus_doctors": {
+      "n": 138,
+      "clusters": 19,
+      "beta_log_hdi": 4.617620880124812,
+      "se_cr1_cluster": 1.4763943262328723,
+      "se_cr2_cluster": 1.6420685105090602,
+      "wild_cluster_p": 0.0295,
+      "wild_draws": 9999,
+      "wild_ci95_null": [
+        -4.334985340383441,
+        4.2032147889823674
+      ],
+      "covariate_coefficient": -0.0026859004389552486,
+      "covariate_p": 0.798
+    },
+    "plus_both": {
+      "n": 138,
+      "clusters": 19,
+      "beta_log_hdi": 1.7842541780952885,
+      "se_cr1_cluster": 2.0136510460615957,
+      "se_cr2_cluster": 2.1799028420626843,
+      "wild_cluster_p": 0.353,
+      "wild_draws": 9999,
+      "wild_ci95_null": [
+        -3.5662679267570274,
+        3.4774877919309612
+      ],
+      "covariate_coefficient": null,
+      "covariate_p": null
+    }
+  },
+  "sample_sizes": {
+    "base": 138,
+    "plus_uhc": 138,
+    "plus_doctors": 138,
+    "plus_both": 138
+  },
+  "coverage_pct": {
+    "uhc": 100.0,
+    "doctors": 100.0
+  },
+  "year_median": {
+    "uhc": 2023.0,
+    "doctors": 2023.0
+  },
+  "corr_with_log_hdi": {
+    "uhc_index": 0.9192872241628012,
+    "doctors_per_10k": 0.8945054514987139
+  },
+  "beta_change_pct": {
+    "plus_uhc_vs_base": -63.51357816604259,
+    "plus_doctors_vs_base": 2.4007455119479326
+  },
+  "note": "Same outcome, region fixed effects and inference as V10; covariates added one at a time to limit collinearity with HDI. Covariate years are reported per country and are not all 2024."
+}

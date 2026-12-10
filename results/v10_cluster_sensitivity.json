@@ -1,0 +1,16 @@
+{
+  "cr1_cluster_se": 1.2423059318823495,
+  "cr2_cluster_se": 1.3678492337873458,
+  "leave_one_region_out_n": 19,
+  "leave_one_region_out_beta_range": [
+    4.0413728495184,
+    5.451147688704717
+  ],
+  "leave_one_region_out_beta_min_country_excluded": "Western Africa",
+  "leave_one_region_out_beta_max_region_excluded": "Western Asia",
+  "leave_one_country_out_n": 138,
+  "leave_one_country_out_beta_range": [
+    4.21331347301667,
+    5.444413498530756
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source": "Knaul FM, Arreola-Ornelas H, Kwete XJ, et al. Distributed Opioids in Morphine Equivalent: A Global Measure of Availability for Palliative Care. J Pain Symptom Manage. 2025;69(2):204-215. PMID: 39490604. DOI: 10.1016/j.jpainsymman.2024.10.026. Table 1.",
+  "unit": "oral morphine equivalent milligrams per milligram of substance",
+  "included_substances_only": true,
+  "note": "Only the six substances included in the published DOME measure are assigned factors. Other INCB-listed opioids in Consumption_in_S-DDD_2015-2024.xlsx are excluded from the DOME-compatible supply metric rather than assigned unverified factors.",
+  "factors": {
+    "Pethidine": 0.25,
+    "Codeine": 0.417,
+    "Morphine": 1.0,
+    "Oxycodone": 1.33,
+    "Hydromorphone": 5.0,
+    "Fentanyl": 83.33
+  }
+}

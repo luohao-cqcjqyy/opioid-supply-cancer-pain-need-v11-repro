@@ -1,0 +1,10 @@
+﻿country,iso3,hdi,hdi_group,pain_n,total_sdddpmpd,morphine_sdddpmpd,sddd_per_pain_per_year,report_status
+United States of America,USA,0.927,Very High HDI,3591049,24099.81,719.41,806.06,positive-reported
+Germany,DEU,0.95,Very High HDI,812017,19981.23,539.43,750.11,positive-reported
+United Kingdom,GBR,0.94,Very High HDI,662596,7770.23,3008.97,289.05,positive-reported
+Australia,AUS,0.946,Very High HDI,336794,5684.62,2531.65,155.27,positive-reported
+Japan,JPN,0.92,Very High HDI,1384534,821.42,27.44,27.47,positive-reported
+China,CHN,0.788,High HDI,5250638,164.54,23.61,16.4,positive-reported
+Argentina,ARG,0.849,Very High HDI,179835,189.71,167.92,17.24,positive-reported
+"Korea, Republic of",KOR,0.929,Very High HDI,336181,1531.84,24.72,85.2,positive-reported
+Canada,CAN,0.935,Very High HDI,438619,12388.96,1809.77,385.69,positive-reported

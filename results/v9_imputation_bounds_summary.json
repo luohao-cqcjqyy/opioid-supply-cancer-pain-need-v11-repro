@@ -1,0 +1,41 @@
+{
+  "method": "countries with no 2024 statistical row imputed at median per-case supply among positive reporters in the same GLOBOCAN region",
+  "n_imputed_countries": 23,
+  "imputed_supply_total": 2404033070.208019,
+  "reported_supply_total": 2398540151.555244,
+  "by_hdi_group": [
+    {
+      "hdi_group": "Low HDI",
+      "reported_supply_share": 0.0007224397890843858,
+      "imputed_supply_share": 0.0021480888936850906,
+      "reported_snr": 0.024523352641275243,
+      "imputed_snr": 0.07291727593161829,
+      "imputed_minus_reported_share_pp": 0.14256491046007047
+    },
+    {
+      "hdi_group": "Medium HDI",
+      "reported_supply_share": 0.005951624709573342,
+      "imputed_supply_share": 0.006163314619376457,
+      "reported_snr": 0.06220841422589597,
+      "imputed_snr": 0.06442106946527829,
+      "imputed_minus_reported_share_pp": 0.021168990980311494
+    },
+    {
+      "hdi_group": "High HDI",
+      "reported_supply_share": 0.0803120911719551,
+      "imputed_supply_share": 0.08047591996039878,
+      "reported_snr": 0.22033107922646397,
+      "imputed_snr": 0.2207805330165399,
+      "imputed_minus_reported_share_pp": 0.01638287884436762
+    },
+    {
+      "hdi_group": "Very High HDI",
+      "reported_supply_share": 0.9130138443293868,
+      "imputed_supply_share": 0.9112126765265394,
+      "reported_snr": 1.7889534645577307,
+      "imputed_snr": 1.7854242679292607,
+      "imputed_minus_reported_share_pp": -0.18011678028474476
+    }
+  ],
+  "interpretation": "reported scenario is the reported-supply share (upper bound if unreported supply is positive); imputed scenario is a transparent median-imputation lower bound, not observed supply"
+}

@@ -1,0 +1,5 @@
+﻿comparison,n,rho,p_approx,ci95_low,ci95_high,scale
+HDI vs per-capita opioid supply (positive reporters),138,0.8785,1.82e-45,0.822,0.9155,matched
+cancer-pain prevalence per 100k vs per-capita supply (positive reporters),138,0.873,3.12e-44,0.8133,0.9107,matched
+HDI vs per-case opioid supply (positive reporters),138,0.7604,2.9e-27,0.667,0.8341,matched
+total primary need vs total annual supply (positive reporters),138,0.839,9.27e-38,0.7734,0.884,matched

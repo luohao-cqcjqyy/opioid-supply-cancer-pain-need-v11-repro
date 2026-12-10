@@ -1,0 +1,31 @@
+{
+  "old_n": 15,
+  "new_A_n": 14,
+  "new_B_n": 4,
+  "old_in_A_n": 11,
+  "old_in_B_n": 4,
+  "old_in_A_or_B_n": 15,
+  "A_iso": [
+    "ARG",
+    "BGD",
+    "CHN",
+    "COL",
+    "EGY",
+    "IDN",
+    "IND",
+    "JPN",
+    "MMR",
+    "NGA",
+    "PER",
+    "PHL",
+    "UKR",
+    "VEN"
+  ],
+  "B_iso": [
+    "CHL",
+    "DZA",
+    "PAK",
+    "VNM"
+  ],
+  "old_only_iso": []
+}

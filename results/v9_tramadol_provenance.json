@@ -1,0 +1,5 @@
+{
+  "official_data_status": "No cross-national 2024 tramadol consumption quantity exists in the INCB 12-substance narcotic-drug table; DOME explicitly excludes tramadol and provides no conversion factor.",
+  "scenario_status": "ILLUSTRATIVE BIAS BOUND, NOT DATA-DERIVED. Tramadol supply set to 0/25/50/100% of each Low/Medium-HDI country's DOME-6 supply.",
+  "direction": "Adding tramadol only in Low/Medium HDI groups reduces the Very High HDI reported supply share and raises Low/Medium SNRs; the observed ordering is preserved at all tested fractions."
+}
